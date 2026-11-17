@@ -117,7 +117,7 @@ function GlowPTModal({ onClose }) {
     'A private journal and weekly streaks, in every patient\'s pocket.',
     'One subscription covers the clinic and the patients join for free.',
     'Reaches every patient, not just the ones you can bill remote monitoring on.',
-    'More completed plans of care, because engaged patients finish their care.',
+    'Built to help more patients finish their plans of care.',
     'Zero work for your therapists. No building, no monitoring, no calls.',
     'Runs alongside any EMR. Nothing to set up, nothing to integrate.',
     'A weekly roster summary and a clinic dashboard to follow activity, trends, and flags.'
@@ -135,12 +135,12 @@ function GlowPTModal({ onClose }) {
         </p>
         <p className="modal__text">
           The GlowPT app keeps physical therapy patients engaged between visits.
-          More completed plans of care and the clinic stays full.
+          Engaged patients are more likely to finish their plans of care, and the clinic stays full.
         </p>
         <ModalFeatureList features={features} />
         <div style={{ borderTop: '1px solid rgba(96, 165, 250, 0.12)', paddingTop: '24px', textAlign: 'center' }}>
           <p style={{ fontFamily: "'Playfair Display', serif", fontWeight: '700', fontSize: '27.7px', color: '#60a5fa', lineHeight: '1.45', marginBottom: '18px' }}>
-            $350 <span style={{ fontSize: '20px' }}>/ month</span>
+            $275 <span style={{ fontSize: '20px' }}>/ month</span>
           </p>
           {/* Self-serve door, deliberately FIRST so the buttons read in the same
               order as the subline above them ("Sign up online, or book a call first").
@@ -430,7 +430,7 @@ function AvailableForPractice() {
             GlowPT
           </h3>
           <p className="card-text">
-            The GlowPT app keeps physical therapy patients engaged between visits. More completed plans of care and the clinic stays full.
+            The GlowPT app keeps physical therapy patients engaged between visits. Engaged patients are more likely to finish their plans of care, and the clinic stays full.
           </p>
           <button className="btn btn--ghost" onClick={() => setGlowOpen(true)} style={{ marginTop: '16px' }}>
             More Info
