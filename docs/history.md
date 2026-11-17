@@ -53,6 +53,155 @@ section ABOVE section 1 and say what it holds.
 
 ---
 
+# 0nn. LINES REPLACED IN V97 (2026-11-17): GlowPT $350 to $275; the pitch claims likelihood, not outcomes; the $350 decoy section rewritten
+
+# FranklinAI — Project Instructions (Version 96, Current)
+
+- **Measured at V94:** `App.jsx` is **860 lines**; the `$350` decoy sits at **lines 143 and 558**.
+
+| **Billing on Stripe since 2026-10-20:** $350/month, **renews monthly, cancel anytime** (Subscription Agreement §6; GlowPT's `RENEWAL_LINE` "Renews monthly. Cancel anytime." on `/onboard`), plus a Stripe billing portal. All in the GlowPT repo. | **No billing claims here.** If one is ever added, use `RENEWAL_LINE` word for word; **no refund or trial claims.** |
+
+| **$350 covers the clinic with no patient limit.** | Feature bullet 3 says so. |
+
+| **GlowPT** | $350 / month | **Two doors: `glowpt.app/onboard` or the discovery call**, both landing at manual activation. | Available card; both CTAs in `GlowPTModal` | Live |
+
+**GlowPT's price:** $350 / month, flat, **no patient limit**, shown in the GlowPT modal. **If it changes, THREE places move: `App.jsx`, this file, and `glowpt/src/lib/marketing.js` (`MONTHLY_PRICE_USD`).** ⚠️ **The price line at `glowpt.app/onboard` is a CONTRACT REQUIREMENT** (Subscription Agreement §5.1: "$350 per month, **or the amount stated at sign-up**"; that line IS the amount stated): never remove it or edit it as marketing copy. It is **two constants on two lines** (`PRICE_LINE` "$350 per month, per clinic." and `PATIENTS_FREE_LINE` "Patients join free.") because one string stranded "free." alone on iPhone portrait. **Do not recombine them.**
+
+> ## ⚠️ THE `$350` DECOY — read before changing GlowPT's price
+
+> **`$350` appears TWICE in `App.jsx` and only one is GlowPT:** **line 143**, inside `GlowPTModal`'s footer (**GlowPT**), and **line 558**, `Monthly Care`'s `price: '$350'` in `Pricing()` (**the custom build's hosting-and-maintenance retainer**, unrelated). **If GlowPT's price moves, line 558 must NOT move with it.** Line numbers drift; confirm by the surrounding function name.
+
+- **GlowPT:** title "GlowPT"; teaser (`card-text`, `:last-of-type`, no inline overrides) **"The GlowPT app keeps physical therapy patients engaged between visits. More completed plans of care and the clinic stays full."** (identical to the modal description; **the second sentence is identical on all four surfaces**); "More Info" (btn--ghost) → `GlowPTModal`. **All GlowPT buttons stay inside the modal**: a visitor reaches the price and features before a signup link.
+
+**GlowPT Modal:** title "GlowPT" (marginTop 6px); subline **"Sign up online, or book a call first."** (its word order matches the button order; **it promises nothing about timing**); description **"The GlowPT app keeps physical therapy patients engaged between visits. More completed plans of care and the clinic stays full."** (**"More completed plans of care" deliberately echoes bullet 5 — do not "vary" it**; the old setup sentence "Patients walk out doing great, then drift off before their plan of care is done." stays deleted on both sites); **eight** feature lines; price $350 / month; **two CTAs.**
+
+3. **"One subscription covers the clinic and the patients join for free."** *(Written three times; the keeper. It answers the per-seat math every owner silently does; **"the patients join for free" names its subject** so "for free" cannot attach to the subscription with `$350` below it.)*
+
+5. **"More completed plans of care, because engaged patients finish their care."**
+
+        $350 / month
+
+Both buttons `padding: '10px 20px', fontSize: '13px'`, `target="_blank" rel="noopener noreferrer"`. The **second** sits in a `<div style={{ marginTop: '12px' }}>` with its own `marginTop: '0'`; the first keeps `.btn`'s inherited 8px (**if the order changes, the wrapper moves to whichever is second**). ⚠️ **The ghost's label and destination match glowpt.app's own primary button** (`<Link to="/onboard">`); **if that label changes, this one changes with it.** **Settled; do not silently redo:** (1) **self-serve first, call second** (David's call, after being told the bottom is the stronger position); (2) **styles NOT flipped**; (3) **the discovery call stays in this modal** (a $350/month product keeps the option to talk first).
+
+- **Custom Pricing:** two tiers, step-stack `marginTop: '0'`: **The Build** (`pricePrefix: 'From'`, `$10,000`, whisper subtext) and **Monthly Care** (`$350`, `/ month`). Price line Playfair 700, 27.7px, blue, marginTop 4px. ⚠️ **Monthly Care's `$350` is the decoy.**
+
+- **Duplicated on purpose, edited together:** the newsletter description (card + modal; `grep -c "A monthly newsletter for physical therapy practices"` → **2**); **across repos**, the GlowPT pitch's second sentence and the eight bullets (`grep -c "More completed plans of care and the clinic stays full"` → **2** here, **1** in `glowpt/src/lib/marketing.js`).
+
+## The 2026-11-17 handoff from claude.ai (pasted into the Code session)
+
+REPO: franklinai-v2 (~/Downloads/franklinai-v2). Handoff from claude.ai, 2026-11-17.
+This one session makes changes in BOTH repos: glowpt (~/Downloads/glowpt) and
+franklinai-v2. David has asked for this explicitly and it overrides the
+cross-repo rules in CLAUDE.md for this task. Read this repo's CLAUDE.md (V96),
+then glowpt's CLAUDE.md and docs/commercial-handoff.md, then the real files.
+claude.ai cannot see the glowpt repo, so confirm every glowpt string against
+the files before changing it.
+
+SCOPE: one sentence, one feature bullet, and GlowPT's price from $350 to $275,
+on every surface in both repos. Nothing else. No layout, style or structure
+changes. Issue 2 is separate: do not touch LATEST_ISSUE_URL.
+
+WHY (David, 2026-11-15 to 2026-11-17):
+- No clinic is live on GlowPT yet, so "More completed plans of care" was an
+  outcome claim with no clinic data behind it. The claim moves from "GlowPT
+  produces completions" to "engaged patients are more likely to finish." What
+  the app does stays stated as fact.
+- GlowPT's price drops to $275 a month, everywhere. David's call: price for
+  volume now, not after resistance to $350. No clinic is paying, so nobody is
+  grandfathered.
+- Rejected: a double-hedged pitch line ("helps to keep... to help with..."),
+  and any version that drops "the clinic stays full".
+
+ORDER: glowpt first, franklinai-v2 second, so the site never shows $275 while
+glowpt.app still charges $350.
+
+=== PART A: glowpt ===
+
+A1. Pitch line, second sentence, wherever it appears (landing header, More
+Info, marketing.js).
+  Find:    More completed plans of care and the clinic stays full.
+  Replace: Engaged patients are more likely to finish their plans of care, and the clinic stays full.
+glowpt.app's own first sentence ("The GlowPT app engages patients between
+visits.") does not change.
+
+A2. Bullet 5 of `whatGlowptIs.points` in src/lib/marketing.js.
+  Find:    More completed plans of care, because engaged patients finish their care.
+  Replace: Built to help more patients finish their plans of care.
+Same position. The other seven bullets do not change.
+
+A3. Price, $350 to $275, everywhere:
+- MONTHLY_PRICE_USD in src/lib/marketing.js.
+- PRICE_LINE on /onboard becomes "$275 per month, per clinic." Keep it and
+  PATIENTS_FREE_LINE as two separate constants.
+- Subscription Agreement section 5.1: "$350 per month" becomes "$275 per
+  month". Leave the rest of the sentence as written and bump the agreement's
+  version stamp.
+- Stripe: add a new $275 monthly price to the existing product and point
+  checkout at it. Do not edit or delete the $350 price. First confirm there are
+  no live subscriptions on it; if there are any, stop and tell David.
+- Search the whole repo, Lambdas and email templates included, for "350" and
+  for the old sentence. Delivery surfaces were missed once before.
+
+If a step needs a permission this session does not have, say which step, finish
+everything else, and leave that step for David. Do not improvise around it.
+
+=== PART B: franklinai-v2, src/App.jsx ===
+
+B1. Pitch line, second sentence. Appears twice: the Available card teaser and
+the GlowPTModal description.
+  Find:    More completed plans of care and the clinic stays full.
+  Replace: Engaged patients are more likely to finish their plans of care, and the clinic stays full.
+The first sentence does not change. In the modal, keep the new sentence on one
+source line.
+
+B2. Feature bullet 5, in GlowPTModal `features`.
+  Find:    'More completed plans of care, because engaged patients finish their care.',
+  Replace: 'Built to help more patients finish their plans of care.',
+
+B3. GlowPT price, in GlowPTModal's footer.
+  Find:    $350 <span style={{ fontSize: '20px' }}>/ month</span>
+  Replace: $275 <span style={{ fontSize: '20px' }}>/ month</span>
+
+DO NOT TOUCH, either repo:
+- `price: '$350'` in Pricing() in App.jsx. That is Monthly Care, the
+  custom-build retainer, a different product. It stays $350.
+- RENEWAL_LINE, the BAA, the activation flow, button labels, order or styles.
+- The first pitch sentence on either site.
+
+VERIFY:
+glowpt
+  Old sentence and old bullet 5: zero matches repo-wide.
+  "350" appears nowhere as GlowPT's price.
+  /onboard shows "$275 per month, per clinic." and a Stripe test-mode checkout
+  charges $275.
+franklinai-v2
+  grep -c "More completed plans of care" src/App.jsx                      -> 0
+  grep -c "Engaged patients are more likely to finish their plans of care, and the clinic stays full." src/App.jsx -> 2
+  grep -c "Built to help more patients finish their plans of care." src/App.jsx -> 1
+  grep -c '\$275' src/App.jsx                                             -> 1
+  grep -c '\$350' src/App.jsx                                             -> 1 (Monthly Care only)
+both
+  Parse `features` and `whatGlowptIs.points` and compare element by element.
+  They must match, same order.
+  No em dashes and no forbidden words in any changed line.
+  Confirm each change on the live site before telling David it is live.
+
+THEN, after David confirms on both live sites, update the docs in separate
+commits:
+- franklinai-v2 CLAUDE.md to V97 with one Change History line: GlowPT's price
+  in the Two-Door table, the Offer Ladder, "GlowPT's price", the GlowPT Modal
+  section and its button diagram; the pitch line and bullet 5; both grep counts
+  in Copy Rules; the Subscription Agreement quote. Rewrite the $350 decoy
+  section: $350 now appears once in App.jsx and it is Monthly Care. Re-measure
+  the line numbers in CURRENT STATE. Retire the rule that "More completed plans
+  of care" echoes bullet 5; the echo is now "finish their plans of care". Bank
+  removed lines in docs/history.md first.
+- glowpt CLAUDE.md and docs/commercial-handoff.md with the new price, strings
+  and agreement version.
+Report which repo each commit landed in, with hashes.
+
+**What the session added to the note:** the Stripe step was David's clicks (a link is tied to one price; the $350 price had 0 subscriptions and is untouched; the link's address did not change). The agreements went v2 to v3, dated November 17, 2026. At 375px the new sentence left "full." alone on glowpt.app's landing header; David approved a non-breaking space between "stays" and "full." there. A Stripe test-mode checkout was not run; David will walk through payment later.
+
 # 0mm. LINES REPLACED IN V96 (2026-10-31): the guide's Kit page gains the cash-practice passage
 
 # FranklinAI — Project Instructions (Version 95, Current)

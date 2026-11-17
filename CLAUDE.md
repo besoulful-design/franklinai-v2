@@ -1,4 +1,4 @@
-# FranklinAI — Project Instructions (Version 96, Current)
+# FranklinAI — Project Instructions (Version 97, Current)
 
 > **READ THIS FILE BEFORE MAKING ANY CHANGE TO THIS REPO.** Read all of it, not just the section you think applies. **If a value looks arbitrary, it is almost certainly hand-tuned and documented here. Look it up first.** A morning was once lost re-deriving a footer geometry this file already specified.
 
@@ -11,7 +11,7 @@
 - **Live:** franklinaisolutions.com on **AWS Amplify** (account `franklinai-web`), DNS in **Route 53**, David's Microsoft 365 mail intact. **The Operator** signup wired to **Kit form `9962049`**, double opt-in ON; Kit sends as the domain, on the **Creator plan, monthly** since 2026-10-14.
 - **Next (David, 2026-10-27):** **Issue 2, 2026-11-17** (dates live in the Calendar; Issues 3 and 4 slid with it). **Send-day routine, every issue:** Kit broadcast → publish to the newsletter site → **Code updates `LATEST_ISSUE_URL` in `App.jsx`** → David posts the Reel from @franklinaisolutions (confirm Instagram's AI label). Between issues: one Instagram post a week, a carousel and a static alternating, built in the Reel kit, never a site matter. **Every email comes from "FranklinAI"** and signs off "David Peterson" over the company name.
 - **Issue 1 of The Operator: SENT 2026-10-20** (broadcast `26443173`) to all 3 subscribers, published at `https://franklinai.kit.com/posts/you-re-running-an-insurance-practice-with-cash-model-marketing` (the slug Kit derives from the subject); its Reel posted the same day. **Cadence is monthly as of 2026-10-03.**
-- **Measured at V94:** `App.jsx` is **860 lines**; the `$350` decoy sits at **lines 143 and 558**.
+- **Measured at V97:** `App.jsx` is **860 lines**; GlowPT's `$275` sits at **line 143**, Monthly Care's `$350` at **line 558**.
 - **Older narrative is in `docs/history.md`:** the full V91 text before the V92 trim is section 0ii; V12 to V57 are section 1. **Do not start a "remains in force" chain.**
 
 ---
@@ -116,9 +116,9 @@ FranklinAI builds custom web apps and tools for businesses — web apps, interna
 | **Signup is self-serve:** `glowpt.app/onboard`, a ~4-field form creating the clinic, manager and patient link. | "Sign up online." "Set up your clinic in a minute." |
 | **Activation is NOT self-serve.** A clinic starts **closed**; David flips it manually, where the BAA and first payment are confirmed. | **Nothing implying patients can start checking in right after signup.** |
 | **Two click-through agreements at signup, FINAL** (BAA and Subscription Agreement, version-stamped; no attorney, David's call 2026-10-20), under an org-level AWS BAA active since August 2026. | Nothing yet. |
-| **Billing on Stripe since 2026-10-20:** $350/month, **renews monthly, cancel anytime** (Subscription Agreement §6; GlowPT's `RENEWAL_LINE` "Renews monthly. Cancel anytime." on `/onboard`), plus a Stripe billing portal. All in the GlowPT repo. | **No billing claims here.** If one is ever added, use `RENEWAL_LINE` word for word; **no refund or trial claims.** |
+| **Billing on Stripe since 2026-10-20:** $275/month (was $350 until 2026-11-17), **renews monthly, cancel anytime** (Subscription Agreement §6; GlowPT's `RENEWAL_LINE` "Renews monthly. Cancel anytime." on `/onboard`), plus a Stripe billing portal. All in the GlowPT repo. | **No billing claims here.** If one is ever added, use `RENEWAL_LINE` word for word; **no refund or trial claims.** |
 | **Demo data only until a clinic signs and pays** (cyber insurance is on David's list before the first real patient). | **Nothing implying live clinics are in production.** |
-| **$350 covers the clinic with no patient limit.** | Feature bullet 3 says so. |
+| **$275 covers the clinic with no patient limit.** | Feature bullet 3 says so. |
 
 - ⛔ **No billing, refund or trial claims on this site.** David settled auto-renewal on 2026-10-20 (Pennsylvania has no auto-renewal statute).
 - ⛔ **Never put an `@glowpt.app` address in a `mailto:`**: glowpt.app has **no root MX record**; mail bounces silently. The contact is **`david@franklinaisolutions.com`**, both sites.
@@ -138,19 +138,19 @@ FranklinAI builds custom web apps and tools for businesses — web apps, interna
 |---|---|---|---|---|
 | **The Operator newsletter** | Free | The free engine, on **Kit**. **Not a product.** | Its own card between Hero and Available | **Live**, Kit form `9962049`, double opt-in |
 | **The reconciliation e-book** | $37, one-time | **Self-serve.** The first paid yes. | **First** product on Available; More Info opens `EbookModal` | **Live** on Kit Commerce since 2026-10-16 |
-| **GlowPT** | $350 / month | **Two doors: `glowpt.app/onboard` or the discovery call**, both landing at manual activation. | Available card; both CTAs in `GlowPTModal` | Live |
+| **GlowPT** | $275 / month | **Two doors: `glowpt.app/onboard` or the discovery call**, both landing at manual activation. | Available card; both CTAs in `GlowPTModal` | Live |
 | **The custom build** | From $10,000 | Needs the discovery call. | Custom Pricing | Live |
 
 **One ask per issue, matched to the issue** (David, 2026-10-16; **reverses** the August 30 rule that every issue closes on the call). Issues the guide answers (the model-confusion issues: 1, 2, 4) **close on the guide**; others (AI, systems and similar) **close on the discovery call**. **Never both. GlowPT is never pitched inside an issue.** The call stays on the site and in the guide's P.S.: newsletter, guide, call.
 
 **The e-book:** **book one is reconciliation** (the newsletter gives the diagnosis free; the book sells the way out). **Checkout: Kit Commerce, DECIDED 2026-09-25.** **Gumroad is merchant of record** (US sales tax, EU VAT); **Kit Commerce is not**, so that liability sits with FranklinAI Solutions LLC; **David chose Kit anyway because every buyer lands on the list, the point of the $37 rung.** **Gumroad or Payhip only if Kit Commerce fails in practice.** Do not assume Stripe directly (Kit pays out through its own Stripe connection). **The price lives in three places that move together:** `App.jsx` (**once**, in the `EbookModal` button label "Buy the Guide · $37"), this file, and the Kit product (id `293598`).
 
-**GlowPT's price:** $350 / month, flat, **no patient limit**, shown in the GlowPT modal. **If it changes, THREE places move: `App.jsx`, this file, and `glowpt/src/lib/marketing.js` (`MONTHLY_PRICE_USD`).** ⚠️ **The price line at `glowpt.app/onboard` is a CONTRACT REQUIREMENT** (Subscription Agreement §5.1: "$350 per month, **or the amount stated at sign-up**"; that line IS the amount stated): never remove it or edit it as marketing copy. It is **two constants on two lines** (`PRICE_LINE` "$350 per month, per clinic." and `PATIENTS_FREE_LINE` "Patients join free.") because one string stranded "free." alone on iPhone portrait. **Do not recombine them.**
+**GlowPT's price:** $275 / month, flat, **no patient limit**, shown in the GlowPT modal (David, 2026-11-17: down from $350, priced for volume; no clinic was paying, so nobody is grandfathered). **If it changes, these move together, GlowPT first: `glowpt/src/lib/marketing.js` (`MONTHLY_PRICE_USD`), Subscription Agreement §5.1 with a bump of `AGREEMENTS_VERSION` (v3 since this change), the Stripe Payment Link, `App.jsx`, and this file.** **A Stripe link is tied to one price, not the product's default:** David adds the new price to the product, then in the link's editor removes the product and adds it back at the new price (the upper box, under Product, not Recommended products); the link's address stays the same and the old price is left alone. ⚠️ **The price line at `glowpt.app/onboard` is a CONTRACT REQUIREMENT** (Subscription Agreement §5.1: "$275 per month, **or the amount stated at sign-up**"; that line IS the amount stated): never remove it or edit it as marketing copy. It is **two constants on two lines** (`PRICE_LINE` "$275 per month, per clinic." and `PATIENTS_FREE_LINE` "Patients join free.") because one string stranded "free." alone on iPhone portrait. **Do not recombine them.**
 
 **Custom Pricing:** **The Build** — From $10,000, whisper subtext "New features quoted and built one at a time, as you grow." (Inter 15px, #8892a4, marginTop: '0'). **Monthly Care** — $350 / month, optional.
 
-> ## ⚠️ THE `$350` DECOY — read before changing GlowPT's price
-> **`$350` appears TWICE in `App.jsx` and only one is GlowPT:** **line 143**, inside `GlowPTModal`'s footer (**GlowPT**), and **line 558**, `Monthly Care`'s `price: '$350'` in `Pricing()` (**the custom build's hosting-and-maintenance retainer**, unrelated). **If GlowPT's price moves, line 558 must NOT move with it.** Line numbers drift; confirm by the surrounding function name.
+> ## ⚠️ `$350` IN `App.jsx` IS MONTHLY CARE, NOT GLOWPT
+> **`$350` appears ONCE in `App.jsx`: line 558, `Monthly Care`'s `price: '$350'` in `Pricing()`** (the custom build's hosting-and-maintenance retainer). **GlowPT's price is `$275`, line 143, in `GlowPTModal`'s footer.** Both were $350 until 2026-11-17; they are different products and **never move together.** Line numbers drift; confirm by the surrounding function name.
 
 **Order rationale.** The e-book first (cheapest paid yes, under the newsletter whose diagnosis it answers), GlowPT second (recurring flagship), then Custom Work as proof, into How It Works and Custom Pricing.
 
@@ -422,7 +422,7 @@ All sections use `.section` → `.container` → `.site-card`. **Order: Hero →
 The e-book first, GlowPT second; state flags `ebookOpen` and `glowOpen`. **Spacing (locked):** heading → first product **12px** (e-book `<h3>` `marginTop: '12px'`); title → teaser **10px** each (`marginBottom: '10px'`); teaser → button **16px** each (e-book teaser `marginBottom: '0'`; buttons `marginTop: '16px'`); between products **28px** (GlowPT `<h3>` `marginTop: '28px'`). Both titles Playfair 800, clamp(30px, 5vw, 35px), white, lineHeight 1.2.
 
 - **The e-book:** title **"What Your Practice Actually Sells"**; teaser (`card-text`) **"A guide for owners running two business models in one building, an insurance practice and a cash practice, and making them work together."**; "More Info" (btn--ghost) → `EbookModal`.
-- **GlowPT:** title "GlowPT"; teaser (`card-text`, `:last-of-type`, no inline overrides) **"The GlowPT app keeps physical therapy patients engaged between visits. More completed plans of care and the clinic stays full."** (identical to the modal description; **the second sentence is identical on all four surfaces**); "More Info" (btn--ghost) → `GlowPTModal`. **All GlowPT buttons stay inside the modal**: a visitor reaches the price and features before a signup link.
+- **GlowPT:** title "GlowPT"; teaser (`card-text`, `:last-of-type`, no inline overrides) **"The GlowPT app keeps physical therapy patients engaged between visits. Engaged patients are more likely to finish their plans of care, and the clinic stays full."** (identical to the modal description; **the second sentence is identical on all four surfaces**); "More Info" (btn--ghost) → `GlowPTModal`. **All GlowPT buttons stay inside the modal**: a visitor reaches the price and features before a signup link.
 
 **EbookModal** (mirrors `GlowPTModal`): title (`modal__title`, marginTop 6px) **"What Your Practice Actually Sells"**, **no subline** (David removed "A self-serve playbook. $37, yours to download." on 2026-10-04). Body, three `modal__text` paragraphs:
 1. *"The marketing pushes the premium programs, the packages, the specialty work, the thing that looks good on a flyer. The money arrives when a patient finishes a plan of care, visit after visit, over weeks. Those are two different businesses."*
@@ -431,14 +431,14 @@ The e-book first, GlowPT second; state flags `ebookOpen` and `glowOpen`. **Spaci
 
 **Paragraphs 1 and 2 are the book's final chapter 1, word for word** (`f841663`, David, 2026-10-16), **and the book wins**; **never reintroduce the two retired framings** (the accident framing and the departmental split). **Footer** (borderTop hairline, paddingTop 24px, centered): one **ghost** button **"Buy the Guide · $37"** (`padding: '12px 26px', fontSize: '15px', marginTop: '0'`; the price lives in the label, joined by a middot; **no standalone price line**) linking to `https://franklinai.kit.com/products/what-your-practice-actually-sells` (`target="_blank" rel="noopener noreferrer"`), then **"A downloadable PDF."** (Inter 14px, #8892a4, lineHeight 1.5, marginTop 12px), then the shared Close.
 
-**GlowPT Modal:** title "GlowPT" (marginTop 6px); subline **"Sign up online, or book a call first."** (its word order matches the button order; **it promises nothing about timing**); description **"The GlowPT app keeps physical therapy patients engaged between visits. More completed plans of care and the clinic stays full."** (**"More completed plans of care" deliberately echoes bullet 5 — do not "vary" it**; the old setup sentence "Patients walk out doing great, then drift off before their plan of care is done." stays deleted on both sites); **eight** feature lines; price $350 / month; **two CTAs.**
+**GlowPT Modal:** title "GlowPT" (marginTop 6px); subline **"Sign up online, or book a call first."** (its word order matches the button order; **it promises nothing about timing**); description **"The GlowPT app keeps physical therapy patients engaged between visits. Engaged patients are more likely to finish their plans of care, and the clinic stays full."** (**"finish their plans of care" deliberately echoes bullet 5 — do not "vary" it**; **the sentence claims likelihood, not an outcome, because no clinic is live: do not restore "More completed plans of care", hedge it twice, or drop "the clinic stays full"**; the old setup sentence "Patients walk out doing great, then drift off before their plan of care is done." stays deleted on both sites); **eight** feature lines; price $275 / month; **two CTAs.**
 
 **The eight feature lines, in live order** (⚠️ **the same list, same order, lives in `glowpt/src/lib/marketing.js`; change one, change the other**):
 1. "A 30-second daily check-in, with warm encouragement that keeps patients coming back."
 2. "A private journal and weekly streaks, in every patient's pocket."
-3. **"One subscription covers the clinic and the patients join for free."** *(Written three times; the keeper. It answers the per-seat math every owner silently does; **"the patients join for free" names its subject** so "for free" cannot attach to the subscription with `$350` below it.)*
+3. **"One subscription covers the clinic and the patients join for free."** *(Written three times; the keeper. It answers the per-seat math every owner silently does; **"the patients join for free" names its subject** so "for free" cannot attach to the subscription with `$275` below it.)*
 4. "Reaches every patient, not just the ones you can bill remote monitoring on."
-5. **"More completed plans of care, because engaged patients finish their care."**
+5. **"Built to help more patients finish their plans of care."**
 6. "Zero work for your therapists. No building, no monitoring, no calls."
 7. **"Runs alongside any EMR. Nothing to set up, nothing to integrate."** *(Seventh, not eighth.)*
 8. **"A weekly roster summary and a clinic dashboard to follow activity, trends, and flags."** ("flags" verified live in the dashboard.)
@@ -447,18 +447,18 @@ The e-book first, GlowPT second; state flags `ebookOpen` and `glowOpen`. **Spaci
 
 ```
 ──────────────── (borderTop hairline, paddingTop 24px, textAlign center)
-        $350 / month
+        $275 / month
    [ Bring GlowPT to Your Clinic ]   ← btn--ghost  → https://glowpt.app/onboard
    [ Book a Free Discovery Call   ]   ← btn--primary → cal.com
 ```
 
-Both buttons `padding: '10px 20px', fontSize: '13px'`, `target="_blank" rel="noopener noreferrer"`. The **second** sits in a `<div style={{ marginTop: '12px' }}>` with its own `marginTop: '0'`; the first keeps `.btn`'s inherited 8px (**if the order changes, the wrapper moves to whichever is second**). ⚠️ **The ghost's label and destination match glowpt.app's own primary button** (`<Link to="/onboard">`); **if that label changes, this one changes with it.** **Settled; do not silently redo:** (1) **self-serve first, call second** (David's call, after being told the bottom is the stronger position); (2) **styles NOT flipped**; (3) **the discovery call stays in this modal** (a $350/month product keeps the option to talk first).
+Both buttons `padding: '10px 20px', fontSize: '13px'`, `target="_blank" rel="noopener noreferrer"`. The **second** sits in a `<div style={{ marginTop: '12px' }}>` with its own `marginTop: '0'`; the first keeps `.btn`'s inherited 8px (**if the order changes, the wrapper moves to whichever is second**). ⚠️ **The ghost's label and destination match glowpt.app's own primary button** (`<Link to="/onboard">`); **if that label changes, this one changes with it.** **Settled; do not silently redo:** (1) **self-serve first, call second** (David's call, after being told the bottom is the stronger position); (2) **styles NOT flipped**; (3) **the discovery call stays in this modal** (a $275/month product keeps the option to talk first).
 
 ### The rest of the page
 
 - **Custom Work:** title (card-title, white, clamp(30px, 5vw, 35px)) "McKenzie Arm Care"; two-sentence teaser; **"Case Study"** ghost button (marginTop 16px) → `CaseStudyModal`: title "McKenzie Arm Care" (marginTop 6px, no "Case Study" label inside), full description, the six features in the **same check-mark list as GlowPT** (`ModalFeatureList`, with `last` so the gap to Close stays 24px), each ending in a period. **The tech note ("Built with React, Supabase…") was removed by David on 2026-09-27; do not restore it.**
 - **How It Works** (capital I, always): three steps, Discovery / Build / Grow; no step numbers rendered; parallel two-sentence structure; step-stack `marginTop: '0'`; step title wrapper marginBottom 10px; copy broadly worded.
-- **Custom Pricing:** two tiers, step-stack `marginTop: '0'`: **The Build** (`pricePrefix: 'From'`, `$10,000`, whisper subtext) and **Monthly Care** (`$350`, `/ month`). Price line Playfair 700, 27.7px, blue, marginTop 4px. ⚠️ **Monthly Care's `$350` is the decoy.**
+- **Custom Pricing:** two tiers, step-stack `marginTop: '0'`: **The Build** (`pricePrefix: 'From'`, `$10,000`, whisper subtext) and **Monthly Care** (`$350`, `/ month`). Price line Playfair 700, 27.7px, blue, marginTop 4px. ⚠️ **Monthly Care's `$350` is not GlowPT's price** (GlowPT is `$275`).
 - **About** (heading "Behind FranklinAI", two lines via `<br />`, lineHeight 1.1, "Behind Franklin" blue, **"AI" white**): headshot `public/david.png`, 120px circle, objectFit cover, **margin '14px auto 10px'**, 3px border rgba(96,165,250,0.3); "David Peterson" (white, marginTop 0); then the bio.
 - **Discovery CTA:** heading **"Let's Build"**; copy "Every project starts with a conversation. Tell us what you need or what's not working, and we'll figure out what to build."; CTA "Book a Free Discovery Call" (`marginTop: 'clamp(4px, 1vw, 8px)', padding: '11px 22px', fontSize: '14px'`); `<EmailOption />` beneath, the **only** place it appears. Section `id="discovery"`.
 
@@ -476,7 +476,7 @@ Both buttons `padding: '10px 20px', fontSize: '13px'`, `target="_blank" rel="noo
 - **GlowPT is always one word, capital G and PT**; it may be **"the GlowPT app"** in running copy. FranklinAI is always one word, capital F and capital AI; the "AI" renders white wherever the wordmark appears. The footer copyright is just "© {year}".
 - **⚠️ THE LEGAL ENTITY IS WRITTEN `FranklinAI Solutions LLC`, WITH NO COMMA**, anywhere, on either site.
 - **⚠️ NEVER END A CLAUSE ON A FLOATING "FOR FREE" OR "FREE" WHERE A PRICE IS NEARBY.** It attaches to whatever the reader last held in mind, usually the thing being sold. **Give it an explicit subject** ("the patients join for free"). Same trap for "included", "at no cost" and "on us".
-- **Duplicated on purpose, edited together:** the newsletter description (card + modal; `grep -c "A monthly newsletter for physical therapy practices"` → **2**); **across repos**, the GlowPT pitch's second sentence and the eight bullets (`grep -c "More completed plans of care and the clinic stays full"` → **2** here, **1** in `glowpt/src/lib/marketing.js`).
+- **Duplicated on purpose, edited together:** the newsletter description (card + modal; `grep -c "A monthly newsletter for physical therapy practices"` → **2**); **across repos**, the GlowPT pitch's second sentence and the eight bullets (`grep -c "Engaged patients are more likely to finish their plans of care, and the clinic stays full"` → **2** here, **1** in `glowpt/src/lib/marketing.js`; glowpt's landing header carries its own copy ending `stays&nbsp;full.`, so "full." never sits alone at 375px).
 - **Kit emails and issues sign off "Warmest wishes,", a paragraph gap, then "David Peterson" with "FranklinAI Solutions LLC" directly under it** (full legal name, no comma; the From line says FranklinAI, so the sign-off is where readers learn who writes, as their consultant, not a friend). In the MCP's content_tree: one paragraph with text `David Peterson\nFranklinAI Solutions LLC` (Kit renders a `<br/>`). Both confirmation emails add *Glad you're here.* above it.
 - **The book wins on shared sentences:** where any surface repeats a sentence from *What Your Practice Actually Sells*, the book's wording is canonical.
 - **"Guide" is the e-book's format word on every public surface** (David, 2026-10-04, **reversing** the switch to "playbook"): the site, the Kit product page and the book. **Do not reintroduce "playbook".**
@@ -577,6 +577,7 @@ Edit the GlowPT repo from here (or this repo from there) only when **David asks 
 
 *One line per version, last five here. V58–V91 are in `docs/history.md` section 0ii (the full V91 text); V12–V57 in section 1.*
 
+- **V97** (2026-11-17) — GlowPT $350 → $275 on both sites, Stripe and the agreement (v3); the pitch's second sentence and bullet 5 now claim likelihood, not outcomes (`0db4017`; glowpt `7a4ff37`); the `$350` decoy section rewritten.
 - **V96** (2026-10-31) — The guide's Kit page gains the insurance-first, cash-practice passage (Calendar's October 30 item); checked against chapter 4 and on the live page.
 - **V95** (2026-10-31) — The guides are a five-book series, A, B, C, F, E (Calendar's October 31 pass); the retired first-Tuesday rule corrected to dates set in the Calendar.
 - **V94** (2026-10-31) — Footer Instagram glyph 50% bigger by `scale(1.5)`, lockup proven unmoved; footer dial `-17px` → `-19px` at David's word and approved by his eye (`b8d8977`, `2779496`).
