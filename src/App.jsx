@@ -134,8 +134,8 @@ function GlowPTModal({ onClose }) {
           Sign up online, or book a call first.
         </p>
         <p className="modal__text">
-          The GlowPT app keeps physical therapy patients engaged between visits.
-          Engaged patients are more likely to finish their plans of care, and the clinic stays full.
+          The GlowPT app helps physical therapy patients stay engaged between visits
+          and finish their plans of care.
         </p>
         <ModalFeatureList features={features} />
         <div style={{ borderTop: '1px solid rgba(96, 165, 250, 0.12)', paddingTop: '24px', textAlign: 'center' }}>
@@ -430,7 +430,7 @@ function AvailableForPractice() {
             GlowPT
           </h3>
           <p className="card-text">
-            The GlowPT app keeps physical therapy patients engaged between visits. Engaged patients are more likely to finish their plans of care, and the clinic stays full.
+            The GlowPT app helps physical therapy patients stay engaged between visits and finish their plans of care.
           </p>
           <button className="btn btn--ghost" onClick={() => setGlowOpen(true)} style={{ marginTop: '16px' }}>
             More Info
