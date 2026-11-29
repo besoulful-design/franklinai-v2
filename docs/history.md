@@ -15,6 +15,7 @@ section of CLAUDE.md, copied from the GlowPT repo's 2026-09-12 trim.
 **Sections, newest bank first.** When a later trim banks more, add a new numbered
 section ABOVE section 1 and say what it holds.
 
+0pp. Lines replaced in V99 (glowpt.app names the niche; the pitch is identical on all four surfaces), plus the V94 Change History line.
 0oo. Lines replaced in V98 (the GlowPT pitch becomes one sentence), plus the V93 Change History line.
 0mm. Lines replaced in V96 (the guide's Kit page gains the cash-practice passage).
 0ll. Lines replaced in V95 (five-book series order; first-Tuesday rule corrected).
@@ -53,6 +54,18 @@ section ABOVE section 1 and say what it holds.
 3. `CLAUDE-MD-TRIM-HANDOFF.md`, the note that started the V58 trim.
 
 ---
+
+# 0pp. LINES REPLACED IN V99 (2026-11-29): glowpt.app names the niche, so the pitch is identical on all four surfaces; the V94 Change History line retired
+
+# FranklinAI — Project Instructions (Version 98, Current)
+
+**What differs between the sites, deliberately:** (1) **two words of the pitch**: this site names the niche ("helps **physical therapy** patients stay engaged…"), glowpt.app, already GlowPT-branded, does not; **otherwise the one sentence is identical on all four surfaces**; (2) glowpt.app carries **the price line and signup path**; (3) **glowpt.app's landing header is deliberately self-sufficient** (reached by URL, search, QR and forwards) — **do not thin it.** **A thin "handoff-only" modal here was rejected:** a visitor reaches the price and feature list before a signup link, so the self-serve door is inside the modal, not on the card.
+
+- **GlowPT:** title "GlowPT"; teaser (`card-text`, `:last-of-type`, no inline overrides) **"The GlowPT app helps physical therapy patients stay engaged between visits and finish their plans of care."** (identical to the modal description; **glowpt.app's two surfaces say the same without "physical therapy"**); "More Info" (btn--ghost) → `GlowPTModal`. **All GlowPT buttons stay inside the modal**: a visitor reaches the price and features before a signup link.
+
+- **Duplicated on purpose, edited together:** the newsletter description (card + modal; `grep -c "A monthly newsletter for physical therapy practices"` → **2**); **across repos**, the GlowPT pitch sentence and the eight bullets (`grep -c "stay engaged between visits"` → **2** here, and **1** each in `glowpt/src/lib/marketing.js` and `glowpt/src/screens/Landing.jsx`; the modal's copy is broken over two source lines after "visits", on purpose, so the line numbers below it hold).
+
+- **V94** (2026-10-31) — Footer Instagram glyph 50% bigger by `scale(1.5)`, lockup proven unmoved; footer dial `-17px` → `-19px` at David's word and approved by his eye (`b8d8977`, `2779496`).
 
 # 0oo. LINES REPLACED IN V98 (2026-11-29): the GlowPT pitch becomes one sentence; the V93 Change History line retired from the last five
 
