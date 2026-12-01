@@ -565,7 +565,7 @@ function Pricing() {
       title: 'Monthly Care',
       prices: [
         { label: 'Websites', price: '$125', suffix: '/ month' },
-        { label: 'Custom apps', price: '$350', suffix: '/ month' }
+        { label: 'Custom Apps', price: '$350', suffix: '/ month' }
       ],
       text: 'Optional. Covers hosting, maintenance, security, and updates.'
     }
@@ -575,7 +575,7 @@ function Pricing() {
     <section className="section">
       <div className="container">
         <div className="site-card" style={{ paddingTop: '16px', paddingBottom: '24px' }}>
-          <h2 className="card-heading" style={{ fontSize: 'clamp(36px, 5.5vw, 58px)', marginBottom: 'clamp(4px, 1.5vw, 10px)', lineHeight: '1.2' }}>Custom Pricing</h2>
+          <h2 className="card-heading" style={{ fontSize: 'clamp(36px, 5.5vw, 58px)', marginBottom: 'clamp(4px, 1.5vw, 10px)', lineHeight: '1.2' }}>Pricing</h2>
           <div className="step-stack" style={{ marginTop: '0' }}>
             {tiers.map(tier => (
               <div key={tier.title} className="step-item">
