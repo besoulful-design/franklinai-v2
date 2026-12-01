@@ -15,6 +15,7 @@ section of CLAUDE.md, copied from the GlowPT repo's 2026-09-12 trim.
 **Sections, newest bank first.** When a later trim banks more, add a new numbered
 section ABOVE section 1 and say what it holds.
 
+0rr. Lines replaced in V101 (Custom Pricing gains a Websites rung), plus the V96 Change History line and the 2026-12-01 handoff.
 0qq. Lines replaced in V100 (footer dial -18px), plus the V95 Change History line.
 0pp. Lines replaced in V99 (glowpt.app names the niche; the pitch is identical on all four surfaces), plus the V94 Change History line.
 0oo. Lines replaced in V98 (the GlowPT pitch becomes one sentence), plus the V93 Change History line.
@@ -55,6 +56,109 @@ section ABOVE section 1 and say what it holds.
 3. `CLAUDE-MD-TRIM-HANDOFF.md`, the note that started the V58 trim.
 
 ---
+
+# 0rr. LINES REPLACED IN V101 (2026-12-01): Custom Pricing gains a Websites rung; the V96 Change History line retired from the last five; the 2026-12-01 handoff
+
+# FranklinAI — Project Instructions (Version 100, Current)
+
+- **Measured at V100:** `App.jsx` is **861 lines**; GlowPT's `$275` sits at **line 143**, Monthly Care's `$350` at **line 558**.
+
+- Everything else is **custom-build work**, scoped after a discovery call, from $10,000.
+
+| **The custom build** | From $10,000 | Needs the discovery call. | Custom Pricing | Live |
+
+**Custom Pricing:** **The Build** — From $10,000, whisper subtext "New features quoted and built one at a time, as you grow." (Inter 15px, #8892a4, marginTop: '0'). **Monthly Care** — $350 / month, optional.
+
+> ## ⚠️ `$350` IN `App.jsx` IS MONTHLY CARE, NOT GLOWPT
+
+> **`$350` appears ONCE in `App.jsx`: line 558, `Monthly Care`'s `price: '$350'` in `Pricing()`** (the custom build's hosting-and-maintenance retainer). **GlowPT's price is `$275`, line 143, in `GlowPTModal`'s footer.** Both were $350 until 2026-11-17; they are different products and **never move together.** Line numbers drift; confirm by the surrounding function name.
+
+- **How It Works** (capital I, always): three steps, Discovery / Build / Grow; no step numbers rendered; parallel two-sentence structure; step-stack `marginTop: '0'`; step title wrapper marginBottom 10px; copy broadly worded.
+
+- **Custom Pricing:** two tiers, step-stack `marginTop: '0'`: **The Build** (`pricePrefix: 'From'`, `$10,000`, whisper subtext) and **Monthly Care** (`$350`, `/ month`). Price line Playfair 700, 27.7px, blue, marginTop 4px. ⚠️ **Monthly Care's `$350` is not GlowPT's price** (GlowPT is `$275`).
+
+- **V96** (2026-10-31) — The guide's Kit page gains the insurance-first, cash-practice passage (Calendar's October 30 item); checked against chapter 4 and on the live page.
+
+## The 2026-12-01 handoff from claude.ai (pasted into the Code session)
+
+REPO: franklinai-v2 (franklinaisolutions.com). Not the GlowPT repo. Nothing in GlowPT changes.
+
+HANDOFF, 2026-12-01: Custom Pricing gains a Websites rung; one How It Works sentence changes.
+This note is the complete, final version. It supersedes the locked Custom Pricing strings in CLAUDE.md V99 and any earlier 2026-12-01 pricing note. If part of an earlier note was already applied, bring Pricing() and HowItWorks() to the final state below, whatever they hold now.
+
+WHY (David's decisions, 2026-12-01)
+- "From $10,000" was the only build price on the site, so an owner who wants a basic website saw an app price. Market check: small business websites run about $1,500 to $15,000; starter custom apps about $7,000 to $20,000. $10,000 is fair for apps and stays.
+- The fix is a lower rung, not a lower app price. The price stays on the site (hiding it was considered and rejected).
+- "The Site" and "The Build" were rejected as names. Plain labels: "Websites" and "Custom Apps".
+- Monthly Care lists a price per rung. $275 was rejected for app care because it matches GlowPT's price. App care stays $350.
+- Copy: "simple" undersold the lower rung; "No hourly meter, no surprises" read like a used car pitch and the flat fee sentence already makes the promise; both rungs close on the identical sentence "One flat fee, set up front."; "features and tools" matches the hero's "Apps & Tools".
+
+SCOPE: src/App.jsx only, in Pricing() and HowItWorks(). Do not touch GlowPTModal, GlowPT's $275, the e-book, nav, footer, or any locked geometry.
+
+1) Pricing(): three tiers, in this order
+
+Tier 1 (NEW)
+  title: 'Websites'
+  pricePrefix: 'From'
+  price: '$3,500'
+  text: 'A website or tool for your practice. One flat fee, set up front.'
+
+Tier 2 (was 'The Build')
+  title: 'Custom Apps'
+  pricePrefix: 'From'
+  price: '$10,000'
+  text: 'A full custom app, built around how your practice runs. One flat fee, set up front.'
+  subtext: 'New features and tools quoted and built one at a time, as you grow.'
+
+Tier 3 Monthly Care: title unchanged, now TWO price lines, each with a label above it, then the text
+  label: 'Websites'      price: '$125'   suffix: '/ month'
+  label: 'Custom apps'   price: '$350'   suffix: '/ month'
+  text: 'Optional. Covers hosting, maintenance, security, and updates.'   (unchanged)
+
+Rendering for the two Monthly Care price lines (match the approved mockup):
+  - label: Inter 15px, #8892a4, lineHeight 1.4, marginTop 12px, marginBottom 0
+  - price: same price line as the other tiers (Playfair 700, 27.7px, #60a5fa, suffix span 20px), margin 0 directly under its label
+  - 10px between the last price and the text paragraph
+  Tiers 1 and 2 keep the existing single price line exactly as it renders today (marginTop 4px).
+  Approved mockup: https://claude.ai/artifact/9yezkpfysQgEEan4nhmZq4
+
+2) HowItWorks(), step "Build", text
+  find:    'You get a purpose-built web app designed around how your team actually operates. User logins, admin tools, messaging, alerts, whatever the job needs.'
+  replace: 'You get a website or a purpose-built web app, designed around how your team actually operates. User logins, admin tools, messaging, alerts, whatever the job needs.'
+  Discovery and Grow are unchanged.
+
+VERIFY
+| Check | Expect |
+|---|---|
+| 'The Build' in App.jsx | 0 |
+| 'Websites' in Pricing() | present (tier title and care label) |
+| 'Custom Apps' | 1 (tier title) |
+| '$3,500' | 1 |
+| '$10,000' | 1 |
+| '$125' | 1 |
+| '$350' in App.jsx | 1, in Pricing() Monthly Care |
+| '$275' | unchanged, GlowPTModal only |
+| 'simple tool' | 0 |
+| 'No hourly meter' | 0 |
+| 'flat project fee' | 0 |
+| 'One flat fee, set up front.' | 2 |
+| 'New features quoted' | 0 |
+| 'New features and tools quoted and built one at a time, as you grow.' | 1 |
+| 'You get a purpose-built web app designed' | 0 |
+| 'You get a website or a purpose-built web app, designed' | 1 |
+| Em dashes, forbidden words in new copy | 0 |
+
+This is a VISUAL change: after the push, confirm the live bundle serves the new strings, then wait for David to confirm on the live site on his phone before touching CLAUDE.md.
+
+THEN UPDATE CLAUDE.md (separate commit, bank anything removed in docs/history.md first)
+- Version bump to V100 with one Change History line.
+- Business, products list: "Everything else is custom-build work, scoped after a discovery call" now reads websites and tools from $3,500, custom apps from $10,000.
+- Offer Ladder table: the custom build row becomes two prices (Websites from $3,500; Custom Apps from $10,000), both needing the discovery call.
+- The "Custom Pricing:" line and the Page Sections "Custom Pricing" bullet: three tiers (Websites, Custom Apps, Monthly Care with $125 websites and $350 custom apps), the new strings including the new whisper subtext, and the two-price rendering values above.
+- The $350 warning section: $350 is still once in App.jsx, now the Custom apps line of Monthly Care; re-measure the line numbers.
+- How It Works bullet: note the Build step's new sentence.
+- CURRENT STATE: re-measure App.jsx's line count and the $275 and $350 line numbers.
+- Report the new version, the file's size and its delta.
 
 # 0qq. LINES REPLACED IN V100 (2026-12-01): the footer dial moves from -19px to -18px; the V95 Change History line retired from the last five
 

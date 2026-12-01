@@ -1,4 +1,4 @@
-# FranklinAI — Project Instructions (Version 100, Current)
+# FranklinAI — Project Instructions (Version 101, Current)
 
 > **READ THIS FILE BEFORE MAKING ANY CHANGE TO THIS REPO.** Read all of it, not just the section you think applies. **If a value looks arbitrary, it is almost certainly hand-tuned and documented here. Look it up first.** A morning was once lost re-deriving a footer geometry this file already specified.
 
@@ -11,7 +11,7 @@
 - **Live:** franklinaisolutions.com on **AWS Amplify** (account `franklinai-web`), DNS in **Route 53**, David's Microsoft 365 mail intact. **The Operator** signup wired to **Kit form `9962049`**, double opt-in ON; Kit sends as the domain, on the **Creator plan, monthly** since 2026-10-14.
 - **Next (David, 2026-10-27):** **Issue 2, 2026-11-17** (dates live in the Calendar; Issues 3 and 4 slid with it). **Send-day routine, every issue:** Kit broadcast → publish to the newsletter site → **Code updates `LATEST_ISSUE_URL` in `App.jsx`** → David posts the Reel from @franklinaisolutions (confirm Instagram's AI label). Between issues: one Instagram post a week, a carousel and a static alternating, built in the Reel kit, never a site matter. **Every email comes from "FranklinAI"** and signs off "David Peterson" over the company name.
 - **Issue 1 of The Operator: SENT 2026-10-20** (broadcast `26443173`) to all 3 subscribers, published at `https://franklinai.kit.com/posts/you-re-running-an-insurance-practice-with-cash-model-marketing` (the slug Kit derives from the subject); its Reel posted the same day. **Cadence is monthly as of 2026-10-03.**
-- **Measured at V100:** `App.jsx` is **861 lines**; GlowPT's `$275` sits at **line 143**, Monthly Care's `$350` at **line 558**.
+- **Measured at V101:** `App.jsx` is **884 lines**; GlowPT's `$275` sits at **line 143**, Monthly Care's `$350` at **line 568**.
 - **Older narrative is in `docs/history.md`:** the full V91 text before the V92 trim is section 0ii; V12 to V57 are section 1. **Do not start a "remains in force" chain.**
 
 ---
@@ -95,7 +95,7 @@ FranklinAI builds custom web apps and tools for businesses — web apps, interna
 **Products under the umbrella:**
 - **GlowPT** — a daily patient check-in app for physical therapy clinics. Clinics subscribe; their patients use it free. Separately branded (amber/navy, **glowpt.app**); on this site it wears FranklinAI's navy-and-blue. **Live, self-serve since V49.**
 - **The reconciliation e-book** — **"What Your Practice Actually Sells,"** **$37**, one-time, self-serve. Written (about 7,600 words, eleven chapters plus an index; the file lives in the claude.ai project); **checkout live on Kit Commerce since 2026-10-16.** ⛔ **The e-book card is NEVER taken down** (David, 2026-09-27). **Do not suggest it.** No coming-soon strip, no pre-sell.
-- Everything else is **custom-build work**, scoped after a discovery call, from $10,000.
+- Everything else is **custom-build work**, scoped after a discovery call: websites and tools from $3,500, custom apps from $10,000.
 - **Clarity is retired** from the site and lineup: re-add nothing of it unless David asks. Parked, not dead.
 
 **Niche-forward front door.** FranklinAI is an umbrella; the headline speaks to the practice and the umbrella breathes one layer down. **Do not "reconcile" it back to a broad headline.**
@@ -139,7 +139,7 @@ FranklinAI builds custom web apps and tools for businesses — web apps, interna
 | **The Operator newsletter** | Free | The free engine, on **Kit**. **Not a product.** | Its own card between Hero and Available | **Live**, Kit form `9962049`, double opt-in |
 | **The reconciliation e-book** | $37, one-time | **Self-serve.** The first paid yes. | **First** product on Available; More Info opens `EbookModal` | **Live** on Kit Commerce since 2026-10-16 |
 | **GlowPT** | $275 / month | **Two doors: `glowpt.app/onboard` or the discovery call**, both landing at manual activation. | Available card; both CTAs in `GlowPTModal` | Live |
-| **The custom build** | From $10,000 | Needs the discovery call. | Custom Pricing | Live |
+| **The custom build** | Websites from $3,500; Custom Apps from $10,000 | Both need the discovery call. | Custom Pricing | Live |
 
 **One ask per issue, matched to the issue** (David, 2026-10-16; **reverses** the August 30 rule that every issue closes on the call). Issues the guide answers (the model-confusion issues: 1, 2, 4) **close on the guide**; others (AI, systems and similar) **close on the discovery call**. **Never both. GlowPT is never pitched inside an issue.** The call stays on the site and in the guide's P.S.: newsletter, guide, call.
 
@@ -147,10 +147,10 @@ FranklinAI builds custom web apps and tools for businesses — web apps, interna
 
 **GlowPT's price:** $275 / month, flat, **no patient limit**, shown in the GlowPT modal (David, 2026-11-17: down from $350, priced for volume; no clinic was paying, so nobody is grandfathered). **If it changes, these move together, GlowPT first: `glowpt/src/lib/marketing.js` (`MONTHLY_PRICE_USD`), Subscription Agreement §5.1 with a bump of `AGREEMENTS_VERSION` (v3 since this change), the Stripe Payment Link, `App.jsx`, and this file.** **A Stripe link is tied to one price, not the product's default:** David adds the new price to the product, then in the link's editor removes the product and adds it back at the new price (the upper box, under Product, not Recommended products); the link's address stays the same and the old price is left alone. ⚠️ **The price line at `glowpt.app/onboard` is a CONTRACT REQUIREMENT** (Subscription Agreement §5.1: "$275 per month, **or the amount stated at sign-up**"; that line IS the amount stated): never remove it or edit it as marketing copy. It is **two constants on two lines** (`PRICE_LINE` "$275 per month, per clinic." and `PATIENTS_FREE_LINE` "Patients join free.") because one string stranded "free." alone on iPhone portrait. **Do not recombine them.**
 
-**Custom Pricing:** **The Build** — From $10,000, whisper subtext "New features quoted and built one at a time, as you grow." (Inter 15px, #8892a4, marginTop: '0'). **Monthly Care** — $350 / month, optional.
+**Custom Pricing** (David, 2026-12-01: "From $10,000" alone showed an owner who wants a basic website an app price; **the fix is a lower rung, not a lower app price, and the price stays on the site**): **Websites** — From $3,500. **Custom Apps** — From $10,000, whisper subtext "New features and tools quoted and built one at a time, as you grow." (Inter 15px, #8892a4, marginTop: '0'). **Monthly Care**, optional, a price per rung — Websites $125 / month, Custom apps $350 / month. **Rejected, do not bring back:** the names "The Site" and "The Build"; **$275 for app care (it matches GlowPT's price)**; "simple" for the lower rung; "No hourly meter, no surprises".
 
-> ## ⚠️ `$350` IN `App.jsx` IS MONTHLY CARE, NOT GLOWPT
-> **`$350` appears ONCE in `App.jsx`: line 558, `Monthly Care`'s `price: '$350'` in `Pricing()`** (the custom build's hosting-and-maintenance retainer). **GlowPT's price is `$275`, line 143, in `GlowPTModal`'s footer.** Both were $350 until 2026-11-17; they are different products and **never move together.** Line numbers drift; confirm by the surrounding function name.
+> ## ⚠️ `$350` IN `App.jsx` IS MONTHLY CARE FOR CUSTOM APPS, NOT GLOWPT
+> **`$350` appears ONCE in `App.jsx`: line 568, the `Custom apps` line of `Monthly Care`'s `prices` in `Pricing()`** (a custom app's hosting-and-maintenance retainer; a website's is `$125`). **GlowPT's price is `$275`, line 143, in `GlowPTModal`'s footer.** Both were $350 until 2026-11-17; they are different products and **never move together.** Line numbers drift; confirm by the surrounding function name.
 
 **Order rationale.** The e-book first (cheapest paid yes, under the newsletter whose diagnosis it answers), GlowPT second (recurring flagship), then Custom Work as proof, into How It Works and Custom Pricing.
 
@@ -457,8 +457,8 @@ Both buttons `padding: '10px 20px', fontSize: '13px'`, `target="_blank" rel="noo
 ### The rest of the page
 
 - **Custom Work:** title (card-title, white, clamp(30px, 5vw, 35px)) "McKenzie Arm Care"; two-sentence teaser; **"Case Study"** ghost button (marginTop 16px) → `CaseStudyModal`: title "McKenzie Arm Care" (marginTop 6px, no "Case Study" label inside), full description, the six features in the **same check-mark list as GlowPT** (`ModalFeatureList`, with `last` so the gap to Close stays 24px), each ending in a period. **The tech note ("Built with React, Supabase…") was removed by David on 2026-09-27; do not restore it.**
-- **How It Works** (capital I, always): three steps, Discovery / Build / Grow; no step numbers rendered; parallel two-sentence structure; step-stack `marginTop: '0'`; step title wrapper marginBottom 10px; copy broadly worded.
-- **Custom Pricing:** two tiers, step-stack `marginTop: '0'`: **The Build** (`pricePrefix: 'From'`, `$10,000`, whisper subtext) and **Monthly Care** (`$350`, `/ month`). Price line Playfair 700, 27.7px, blue, marginTop 4px. ⚠️ **Monthly Care's `$350` is not GlowPT's price** (GlowPT is `$275`).
+- **How It Works** (capital I, always): three steps, Discovery / Build / Grow; no step numbers rendered; parallel two-sentence structure; step-stack `marginTop: '0'`; step title wrapper marginBottom 10px; copy broadly worded; **Build** opens "You get a website or a purpose-built web app, designed around how your team actually operates." (2026-12-01).
+- **Custom Pricing:** three tiers, step-stack `marginTop: '0'`: **Websites** (`pricePrefix: 'From'`, `$3,500`; text "A website or tool for your practice. One flat fee, set up front."), **Custom Apps** (`pricePrefix: 'From'`, `$10,000`; text "A full custom app, built around how your practice runs. One flat fee, set up front."; whisper subtext) and **Monthly Care** (a `prices` array of two lines; text "Optional. Covers hosting, maintenance, security, and updates."). **Both rungs close on the identical sentence** (`grep -c "One flat fee, set up front."` → **2**); **do not join "up" and "front."** (David, 2026-12-01: "up" belongs with "set"). "your practice" here names no niche. Single price line: Playfair 700, 27.7px, blue, marginTop 4px, wrapper marginBottom 6px. **Monthly Care's two price lines:** each a label ("Websites", "Custom apps"; Inter 15px, #8892a4, lineHeight 1.4, marginTop 12px, marginBottom 0) with its price line directly under it (margin 0, suffix span 20px); wrapper marginBottom 10px before the text. ⚠️ **Monthly Care's `$350` is not GlowPT's price** (GlowPT is `$275`).
 - **About** (heading "Behind FranklinAI", two lines via `<br />`, lineHeight 1.1, "Behind Franklin" blue, **"AI" white**): headshot `public/david.png`, 120px circle, objectFit cover, **margin '14px auto 10px'**, 3px border rgba(96,165,250,0.3); "David Peterson" (white, marginTop 0); then the bio.
 - **Discovery CTA:** heading **"Let's Build"**; copy "Every project starts with a conversation. Tell us what you need or what's not working, and we'll figure out what to build."; CTA "Book a Free Discovery Call" (`marginTop: 'clamp(4px, 1vw, 8px)', padding: '11px 22px', fontSize: '14px'`); `<EmailOption />` beneath, the **only** place it appears. Section `id="discovery"`.
 
@@ -577,9 +577,9 @@ Edit the GlowPT repo from here (or this repo from there) only when **David asks 
 
 *One line per version, last five here. V58–V91 are in `docs/history.md` section 0ii (the full V91 text); V12–V57 in section 1.*
 
+- **V101** (2026-12-01) — Custom Pricing gains a Websites rung (from $3,500) above Custom Apps (was "The Build"); Monthly Care shows $125 and $350; How It Works' Build step names websites (`f3cc93a`; claude.ai's handoff banked).
 - **V100** (2026-12-01) — Footer dial `-19px` → `-18px` at David's word, approved by his eye on the live site (`ae821d0`).
 - **V99** (2026-11-29) — glowpt.app names the niche too: the pitch sentence is now word-identical on all four surfaces (doc only here; glowpt same day).
 - **V98** (2026-11-29) — The GlowPT pitch is one sentence on all four surfaces, "…helps physical therapy patients stay engaged between visits and finish their plans of care." here (David; glowpt same day).
 - **V97** (2026-11-17) — GlowPT $350 → $275 on both sites, Stripe and the agreement (v3); the pitch's second sentence and bullet 5 now claim likelihood, not outcomes (`0db4017`; glowpt `7a4ff37`); the `$350` decoy section rewritten.
-- **V96** (2026-10-31) — The guide's Kit page gains the insurance-first, cash-practice passage (Calendar's October 30 item); checked against chapter 4 and on the live page.
 - **V92** (2026-10-25) — **Trimmed from 115,100 bytes** (David's go-ahead): full V91 text banked verbatim (`docs/history.md` 0ii); finished Open Items, Change History before V88 and narratives archived; duplicates merged (the inline-styles table into Nav and Footer; Header Sizing and the nav/footer/newsletter type rows into their sections); every value, copy string, ID and rule kept, probed by name; the trim line lowered to ~100 KB (~80 KB was proposed, but the trimmed file is about 85 KB).
