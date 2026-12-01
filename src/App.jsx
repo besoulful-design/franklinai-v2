@@ -448,12 +448,12 @@ function HowItWorks() {
     {
       number: '01',
       title: 'Discovery',
-      text: 'A free call to understand how your business runs, what\'s slowing you down, and what a custom tool could solve. No pitch decks, just a real conversation.'
+      text: 'A free call to understand how your business runs, what\'s slowing you down, and what a custom tool could\u00a0solve.'
     },
     {
       number: '02',
       title: 'Build',
-      text: 'You get a website or a purpose-built web app, designed around how your team actually operates. User logins, admin tools, messaging, alerts, whatever the job\u00a0needs.'
+      text: 'You get a website or a purpose-built web app, designed around how your team actually\u00a0operates.'
     },
     {
       number: '03',
@@ -556,7 +556,7 @@ function Pricing() {
       title: 'Custom Apps',
       pricePrefix: 'From',
       price: '$10,000',
-      text: 'A full custom app, built around how your practice runs. One flat fee, set up front.',
+      text: 'A full custom app, built around how your practice runs. User logins, admin tools, messaging, alerts, whatever the job needs. One flat fee, set up front.',
       subtext: 'New features and tools quoted and built one at a time, as you grow.'
     },
     {
