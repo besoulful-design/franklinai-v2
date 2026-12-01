@@ -15,6 +15,7 @@ section of CLAUDE.md, copied from the GlowPT repo's 2026-09-12 trim.
 **Sections, newest bank first.** When a later trim banks more, add a new numbered
 section ABOVE section 1 and say what it holds.
 
+0qq. Lines replaced in V100 (footer dial -18px), plus the V95 Change History line.
 0pp. Lines replaced in V99 (glowpt.app names the niche; the pitch is identical on all four surfaces), plus the V94 Change History line.
 0oo. Lines replaced in V98 (the GlowPT pitch becomes one sentence), plus the V93 Change History line.
 0mm. Lines replaced in V96 (the guide's Kit page gains the cash-practice passage).
@@ -54,6 +55,20 @@ section ABOVE section 1 and say what it holds.
 3. `CLAUDE-MD-TRIM-HANDOFF.md`, the note that started the V58 trim.
 
 ---
+
+# 0qq. LINES REPLACED IN V100 (2026-12-01): the footer dial moves from -19px to -18px; the V95 Change History line retired from the last five
+
+# FranklinAI — Project Instructions (Version 99, Current)
+
+- **Measured at V97:** `App.jsx` is **860 lines**; GlowPT's `$275` sits at **line 143**, Monthly Care's `$350` at **line 558**.
+
+- **Footer brand row `<div>`: `transform: 'translateX(-19px)'`** — the footer's single dial. **Hand-tuned:** David, by eye on the live site: 2026-10-25, `-14px` read slightly right, `-20px` too far left, `-17px` centered; 2026-10-31, once the Instagram glyph grew, he asked for a small nudge left and approved `-19px`. **Footer text column: no `transform`.**
+
+**The footer lockup is CLOSED.** The kite on the **left**, one text column to its right holding **all four lines** (wordmark, "Solutions LLC", the domain, the copyright with the Instagram glyph at its end), centered with each other. **Do not restructure it, do not move the fine print out of the column, and do not recompute the `-19px` dial.** **Tried and reverted; do not try again:** (1) **`alignSelf: 'stretch'` on the fine-print spans while the column stayed flex** (V46; no effect, the *column* was still flex); (2) **the dial changed from `-14px` to a "derived" `-24.09px`** (dragged the signature left); (3) **the fine print moved out of the column into its own page-centered block** (rejected on sight); (4) **removing the footer dial entirely** (same); (5) **the Instagram glyph as a fifth line of its own** (2026-10-25; made the footer too tall). The copyright was fixed by the two per-line changes above, nothing structural.
+
+- **Brand row:** `display: 'flex'`, `alignItems: 'flex-start'`, `gap: '4px'`, **`transform: 'translateX(-19px)'`**.
+
+- **V95** (2026-10-31) — The guides are a five-book series, A, B, C, F, E (Calendar's October 31 pass); the retired first-Tuesday rule corrected to dates set in the Calendar.
 
 # 0pp. LINES REPLACED IN V99 (2026-11-29): glowpt.app names the niche, so the pitch is identical on all four surfaces; the V94 Change History line retired
 
