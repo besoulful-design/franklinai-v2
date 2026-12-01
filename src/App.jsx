@@ -556,8 +556,7 @@ function Pricing() {
       title: 'Custom Apps',
       pricePrefix: 'From',
       price: '$10,000',
-      text: 'A full custom app, built around how your practice runs. User logins, admin tools, messaging, alerts, whatever the job needs. One flat fee, set up front.',
-      subtext: 'New features and tools quoted and built one at a time, as you grow.'
+      text: 'A full custom app, built around how your practice runs. User logins, admin tools, messaging, alerts, whatever the job needs. One flat fee, set up front.'
     },
     {
       /* One price per rung, each under its own label. The custom-app figure
@@ -601,11 +600,6 @@ function Pricing() {
                   )}
                 </div>
                 <p className="step-item__text">{tier.text}</p>
-                {tier.subtext && (
-                  <p style={{ fontFamily: "'Inter', sans-serif", fontSize: '15px', color: '#8892a4', marginTop: '0' }}>
-                    {tier.subtext}
-                  </p>
-                )}
               </div>
             ))}
           </div>
