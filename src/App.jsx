@@ -453,7 +453,7 @@ function HowItWorks() {
     {
       number: '02',
       title: 'Build',
-      text: 'You get a purpose-built web app designed around how your team actually operates. User logins, admin tools, messaging, alerts, whatever the job needs.'
+      text: 'You get a website or a purpose-built web app, designed around how your team actually operates. User logins, admin tools, messaging, alerts, whatever the job needs.'
     },
     {
       number: '03',
@@ -547,16 +547,26 @@ function CustomWork() {
 function Pricing() {
   const tiers = [
     {
-      title: 'The Build',
+      title: 'Websites',
       pricePrefix: 'From',
-      price: '$10,000',
-      text: 'One flat project fee, set up front. No hourly meter, no surprises.',
-      subtext: 'New features quoted and built one at a time, as you grow.'
+      price: '$3,500',
+      text: 'A website or tool for your practice. One flat fee, set up front.'
     },
     {
+      title: 'Custom Apps',
+      pricePrefix: 'From',
+      price: '$10,000',
+      text: 'A full custom app, built around how your practice runs. One flat fee, set up front.',
+      subtext: 'New features and tools quoted and built one at a time, as you grow.'
+    },
+    {
+      /* One price per rung, each under its own label. The custom-app figure
+         is care for a custom build, never GlowPT's price (in GlowPTModal). */
       title: 'Monthly Care',
-      price: '$350',
-      priceSuffix: '/ month',
+      prices: [
+        { label: 'Websites', price: '$125', suffix: '/ month' },
+        { label: 'Custom apps', price: '$350', suffix: '/ month' }
+      ],
       text: 'Optional. Covers hosting, maintenance, security, and updates.'
     }
   ];
@@ -569,13 +579,26 @@ function Pricing() {
           <div className="step-stack" style={{ marginTop: '0' }}>
             {tiers.map(tier => (
               <div key={tier.title} className="step-item">
-                <div style={{ marginBottom: '6px', textAlign: 'center' }}>
+                <div style={{ marginBottom: tier.prices ? '10px' : '6px', textAlign: 'center' }}>
                   <h3 className="step-item__title" style={{ fontSize: 'clamp(30px, 5vw, 35px)', textAlign: 'center' }}>{tier.title}</h3>
-                  <p style={{ fontFamily: "'Playfair Display', serif", fontWeight: '700', fontSize: '27.7px', color: '#60a5fa', marginTop: '4px' }}>
-                    {tier.pricePrefix && <span style={{ fontSize: '20px' }}>{tier.pricePrefix} </span>}
-                    {tier.price}
-                    {tier.priceSuffix && <span style={{ fontSize: '20px' }}> {tier.priceSuffix}</span>}
-                  </p>
+                  {tier.prices ? (
+                    tier.prices.map(line => (
+                      <div key={line.label}>
+                        <p style={{ fontFamily: "'Inter', sans-serif", fontSize: '15px', color: '#8892a4', lineHeight: '1.4', marginTop: '12px', marginBottom: '0' }}>
+                          {line.label}
+                        </p>
+                        <p style={{ fontFamily: "'Playfair Display', serif", fontWeight: '700', fontSize: '27.7px', color: '#60a5fa', margin: '0' }}>
+                          {line.price}
+                          <span style={{ fontSize: '20px' }}> {line.suffix}</span>
+                        </p>
+                      </div>
+                    ))
+                  ) : (
+                    <p style={{ fontFamily: "'Playfair Display', serif", fontWeight: '700', fontSize: '27.7px', color: '#60a5fa', marginTop: '4px' }}>
+                      {tier.pricePrefix && <span style={{ fontSize: '20px' }}>{tier.pricePrefix} </span>}
+                      {tier.price}
+                    </p>
+                  )}
                 </div>
                 <p className="step-item__text">{tier.text}</p>
                 {tier.subtext && (
