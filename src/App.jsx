@@ -448,17 +448,17 @@ function HowItWorks() {
     {
       number: '01',
       title: 'Discovery',
-      text: 'A free call to understand how your business runs, what\'s slowing you down, and what a custom tool could\u00a0solve.'
+      text: 'We start with a free call to understand how your business runs, what\'s slowing you down, and what to\u00a0build.'
     },
     {
       number: '02',
       title: 'Build',
-      text: 'You get a website or a purpose-built web app, designed around how your team actually\u00a0operates.'
+      text: 'We build your website or custom app around how your team actually\u00a0works.'
     },
     {
       number: '03',
       title: 'Grow',
-      text: 'After launch, we handle hosting and maintenance. As your business evolves, new features get scoped and built on your\u00a0terms.'
+      text: 'After launch, we can handle hosting and maintenance, and add new features one at a time as your business\u00a0grows.'
     }
   ];
 
