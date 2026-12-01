@@ -15,6 +15,7 @@ section of CLAUDE.md, copied from the GlowPT repo's 2026-09-12 trim.
 **Sections, newest bank first.** When a later trim banks more, add a new numbered
 section ABOVE section 1 and say what it holds.
 
+0ss. Lines replaced in V102 (heading "Pricing", label "Custom Apps", joined last words), plus the V97 Change History line.
 0rr. Lines replaced in V101 (Custom Pricing gains a Websites rung), plus the V96 Change History line and the 2026-12-01 handoff.
 0qq. Lines replaced in V100 (footer dial -18px), plus the V95 Change History line.
 0pp. Lines replaced in V99 (glowpt.app names the niche; the pitch is identical on all four surfaces), plus the V94 Change History line.
@@ -56,6 +57,30 @@ section ABOVE section 1 and say what it holds.
 3. `CLAUDE-MD-TRIM-HANDOFF.md`, the note that started the V58 trim.
 
 ---
+
+# 0ss. LINES REPLACED IN V102 (2026-12-01): the pricing card's heading becomes "Pricing"; the care label becomes "Custom Apps"; the V97 Change History line retired from the last five
+
+# FranklinAI — Project Instructions (Version 101, Current)
+
+- **Measured at V101:** `App.jsx` is **884 lines**; GlowPT's `$275` sits at **line 143**, Monthly Care's `$350` at **line 568**.
+
+| **The custom build** | Websites from $3,500; Custom Apps from $10,000 | Both need the discovery call. | Custom Pricing | Live |
+
+**Custom Pricing** (David, 2026-12-01: "From $10,000" alone showed an owner who wants a basic website an app price; **the fix is a lower rung, not a lower app price, and the price stays on the site**): **Websites** — From $3,500. **Custom Apps** — From $10,000, whisper subtext "New features and tools quoted and built one at a time, as you grow." (Inter 15px, #8892a4, marginTop: '0'). **Monthly Care**, optional, a price per rung — Websites $125 / month, Custom apps $350 / month. **Rejected, do not bring back:** the names "The Site" and "The Build"; **$275 for app care (it matches GlowPT's price)**; "simple" for the lower rung; "No hourly meter, no surprises".
+
+> **`$350` appears ONCE in `App.jsx`: line 568, the `Custom apps` line of `Monthly Care`'s `prices` in `Pricing()`** (a custom app's hosting-and-maintenance retainer; a website's is `$125`). **GlowPT's price is `$275`, line 143, in `GlowPTModal`'s footer.** Both were $350 until 2026-11-17; they are different products and **never move together.** Line numbers drift; confirm by the surrounding function name.
+
+**Order rationale.** The e-book first (cheapest paid yes, under the newsletter whose diagnosis it answers), GlowPT second (recurring flagship), then Custom Work as proof, into How It Works and Custom Pricing.
+
+**Three-tier headings:** (1) **hero** label and headline; (2) **section card headings**: Newsletter, Available, Custom Work, How It Works, Custom Pricing, Behind FranklinAI, Let's Build; (3) **secondary sub-titles**, all white (sizes in the table). Price numbers are a separate fixed size, **27.7px**. **No heading on the page is italic or off-tier.**
+
+All sections use `.section` → `.container` → `.site-card`. **Order: Hero → Newsletter (The Operator) → Available → Custom Work → How It Works → Custom Pricing → About → Discovery CTA**, read as one sentence: here's what I do → the free thing worth following → what's available → proof I build custom → how the work goes and what it costs → who I am → let's talk.
+
+- **How It Works** (capital I, always): three steps, Discovery / Build / Grow; no step numbers rendered; parallel two-sentence structure; step-stack `marginTop: '0'`; step title wrapper marginBottom 10px; copy broadly worded; **Build** opens "You get a website or a purpose-built web app, designed around how your team actually operates." (2026-12-01).
+
+- **Custom Pricing:** three tiers, step-stack `marginTop: '0'`: **Websites** (`pricePrefix: 'From'`, `$3,500`; text "A website or tool for your practice. One flat fee, set up front."), **Custom Apps** (`pricePrefix: 'From'`, `$10,000`; text "A full custom app, built around how your practice runs. One flat fee, set up front."; whisper subtext) and **Monthly Care** (a `prices` array of two lines; text "Optional. Covers hosting, maintenance, security, and updates."). **Both rungs close on the identical sentence** (`grep -c "One flat fee, set up front."` → **2**); **do not join "up" and "front."** (David, 2026-12-01: "up" belongs with "set"). "your practice" here names no niche. Single price line: Playfair 700, 27.7px, blue, marginTop 4px, wrapper marginBottom 6px. **Monthly Care's two price lines:** each a label ("Websites", "Custom apps"; Inter 15px, #8892a4, lineHeight 1.4, marginTop 12px, marginBottom 0) with its price line directly under it (margin 0, suffix span 20px); wrapper marginBottom 10px before the text. ⚠️ **Monthly Care's `$350` is not GlowPT's price** (GlowPT is `$275`).
+
+- **V97** (2026-11-17) — GlowPT $350 → $275 on both sites, Stripe and the agreement (v3); the pitch's second sentence and bullet 5 now claim likelihood, not outcomes (`0db4017`; glowpt `7a4ff37`); the `$350` decoy section rewritten.
 
 # 0rr. LINES REPLACED IN V101 (2026-12-01): Custom Pricing gains a Websites rung; the V96 Change History line retired from the last five; the 2026-12-01 handoff
 
