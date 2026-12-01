@@ -453,12 +453,12 @@ function HowItWorks() {
     {
       number: '02',
       title: 'Build',
-      text: 'You get a website or a purpose-built web app, designed around how your team actually operates. User logins, admin tools, messaging, alerts, whatever the job needs.'
+      text: 'You get a website or a purpose-built web app, designed around how your team actually operates. User logins, admin tools, messaging, alerts, whatever the job\u00a0needs.'
     },
     {
       number: '03',
       title: 'Grow',
-      text: 'After launch, we handle hosting and maintenance. As your business evolves, new features get scoped and built on your terms.'
+      text: 'After launch, we handle hosting and maintenance. As your business evolves, new features get scoped and built on your\u00a0terms.'
     }
   ];
 
