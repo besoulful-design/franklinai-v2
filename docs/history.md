@@ -15,6 +15,7 @@ section of CLAUDE.md, copied from the GlowPT repo's 2026-09-12 trim.
 **Sections, newest bank first.** When a later trim banks more, add a new numbered
 section ABOVE section 1 and say what it holds.
 
+0tt. Lines replaced in V103 (How It Works rewritten as three one-sentence steps; Custom Apps text), plus the V98 Change History line.
 0ss. Lines replaced in V102 (heading "Pricing", label "Custom Apps", joined last words), plus the V97 Change History line.
 0rr. Lines replaced in V101 (Custom Pricing gains a Websites rung), plus the V96 Change History line and the 2026-12-01 handoff.
 0qq. Lines replaced in V100 (footer dial -18px), plus the V95 Change History line.
@@ -57,6 +58,22 @@ section ABOVE section 1 and say what it holds.
 3. `CLAUDE-MD-TRIM-HANDOFF.md`, the note that started the V58 trim.
 
 ---
+
+# 0tt. LINES REPLACED IN V103 (2026-12-01): How It Works becomes three one-sentence steps; the feature list moves to Custom Apps; the whisper line removed; the V98 Change History line retired from the last five
+
+# FranklinAI — Project Instructions (Version 102, Current)
+
+- **Measured at V102:** `App.jsx` is **884 lines**; GlowPT's `$275` sits at **line 143**, Monthly Care's `$350` at **line 568**.
+
+**Pricing** (**the card's heading is "Pricing", not "Custom Pricing"**, David, 2026-12-01: with a Websites rung on it, "Custom" was too narrow; same day: "From $10,000" alone showed an owner who wants a basic website an app price; **the fix is a lower rung, not a lower app price, and the price stays on the site**): **Websites** — From $3,500. **Custom Apps** — From $10,000, whisper subtext "New features and tools quoted and built one at a time, as you grow." (Inter 15px, #8892a4, marginTop: '0'). **Monthly Care**, optional, a price per rung — Websites $125 / month, Custom Apps $350 / month. **Rejected, do not bring back:** the names "The Site" and "The Build"; **$275 for app care (it matches GlowPT's price)**; "simple" for the lower rung; "No hourly meter, no surprises".
+
+> **`$350` appears ONCE in `App.jsx`: line 568, the `Custom Apps` line of `Monthly Care`'s `prices` in `Pricing()`** (a custom app's hosting-and-maintenance retainer; a website's is `$125`). **GlowPT's price is `$275`, line 143, in `GlowPTModal`'s footer.** Both were $350 until 2026-11-17; they are different products and **never move together.** Line numbers drift; confirm by the surrounding function name.
+
+- **How It Works** (capital I, always): three steps, Discovery / Build / Grow; no step numbers rendered; parallel two-sentence structure; step-stack `marginTop: '0'`; step title wrapper marginBottom 10px; copy broadly worded; **Build** opens "You get a website or a purpose-built web app, designed around how your team actually operates." (2026-12-01); **"job needs." and "your terms." are each joined by a non-breaking space (`\u00a0`)** so "needs." and "terms." never sit alone on a phone (David saw both stranded, 2026-12-01).
+
+- **Pricing** (heading "Pricing"): three tiers, step-stack `marginTop: '0'`: **Websites** (`pricePrefix: 'From'`, `$3,500`; text "A website or tool for your practice. One flat fee, set up front."), **Custom Apps** (`pricePrefix: 'From'`, `$10,000`; text "A full custom app, built around how your practice runs. One flat fee, set up front."; whisper subtext) and **Monthly Care** (a `prices` array of two lines; text "Optional. Covers hosting, maintenance, security, and updates."). **Both rungs close on the identical sentence** (`grep -c "One flat fee, set up front."` → **2**); **do not join "up" and "front."** (David, 2026-12-01: "up" belongs with "set"). "your practice" here names no niche. Single price line: Playfair 700, 27.7px, blue, marginTop 4px, wrapper marginBottom 6px. **Monthly Care's two price lines:** each a label ("Websites", "Custom Apps", title case at David's word; Inter 15px, #8892a4, lineHeight 1.4, marginTop 12px, marginBottom 0) with its price line directly under it (margin 0, suffix span 20px); wrapper marginBottom 10px before the text. ⚠️ **Monthly Care's `$350` is not GlowPT's price** (GlowPT is `$275`).
+
+- **V98** (2026-11-29) — The GlowPT pitch is one sentence on all four surfaces, "…helps physical therapy patients stay engaged between visits and finish their plans of care." here (David; glowpt same day).
 
 # 0ss. LINES REPLACED IN V102 (2026-12-01): the pricing card's heading becomes "Pricing"; the care label becomes "Custom Apps"; the V97 Change History line retired from the last five
 
