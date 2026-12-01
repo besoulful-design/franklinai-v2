@@ -666,13 +666,14 @@ function Footer() {
           -14px until 2026-10-25, when David saw it read slightly right; -20px
           read too far left; -17px is halfway back, by David's eye. -19px since
           2026-10-31: the bigger Instagram glyph added weight on the right, and
-          David asked for a small nudge left. */}
+          David asked for a small nudge left. -18px since 2026-12-01: David
+          asked for a small nudge back to the right. */}
       <div
         style={{
           display: 'flex',
           alignItems: 'flex-start',
           gap: '4px',
-          transform: 'translateX(-19px)'
+          transform: 'translateX(-18px)'
         }}
       >
         <span style={{ flexShrink: 0, display: 'flex' }}>
