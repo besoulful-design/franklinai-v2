@@ -15,6 +15,7 @@ section of CLAUDE.md, copied from the GlowPT repo's 2026-09-12 trim.
 **Sections, newest bank first.** When a later trim banks more, add a new numbered
 section ABOVE section 1 and say what it holds.
 
+0uu. Lines replaced in V104 (12px under every card heading), plus the V99 Change History line.
 0tt. Lines replaced in V103 (How It Works rewritten as three one-sentence steps; Custom Apps text), plus the V98 Change History line.
 0ss. Lines replaced in V102 (heading "Pricing", label "Custom Apps", joined last words), plus the V97 Change History line.
 0rr. Lines replaced in V101 (Custom Pricing gains a Websites rung), plus the V96 Change History line and the 2026-12-01 handoff.
@@ -58,6 +59,24 @@ section ABOVE section 1 and say what it holds.
 3. `CLAUDE-MD-TRIM-HANDOFF.md`, the note that started the V58 trim.
 
 ---
+
+# 0uu. LINES REPLACED IN V104 (2026-12-02): every card heading gets a flat 12px bottom margin; the About photo's top margin becomes 18px; the V99 Change History line retired from the last five
+
+# FranklinAI — Project Instructions (Version 103, Current)
+
+- **Measured at V103:** `App.jsx` is **878 lines**; GlowPT's `$275` sits at **line 143**, Monthly Care's `$350` at **line 567**.
+
+- **Header "Newsletter"** — blue `card-heading`, `clamp(36px, 5.5vw, 58px)`, `lineHeight: '1.2'`, `marginBottom: 'clamp(4px, 1.5vw, 10px)'`.
+
+| Section card headings (all seven, incl. "Newsletter") | Playfair Display | 800 | **clamp(36px, 5.5vw, 58px)**, blue, **lineHeight 1.2** (About 1.1), **marginBottom clamp(4px, 1.5vw, 10px)** |
+
+**Card padding:** every `.site-card` carries inline **`paddingTop: '16px'`** and **`paddingBottom: '24px'`** (sides 40px). Each `card-heading` carries **`marginBottom: 'clamp(4px, 1.5vw, 10px)'`** and an explicit **`lineHeight: '1.2'`** (About 1.1); without it headings inherit the body's `1.6` and pad ~15px of dead space. **No negative-margin pulls anywhere below a heading.** Both `step-stack` wrappers sit at `marginTop: '0'`; the About headshot at `margin: '14px auto 10px'`.
+
+The e-book first, GlowPT second; state flags `ebookOpen` and `glowOpen`. **Spacing (locked):** heading → first product **12px** (e-book `<h3>` `marginTop: '12px'`); title → teaser **10px** each (`marginBottom: '10px'`); teaser → button **16px** each (e-book teaser `marginBottom: '0'`; buttons `marginTop: '16px'`); between products **28px** (GlowPT `<h3>` `marginTop: '28px'`). Both titles Playfair 800, clamp(30px, 5vw, 35px), white, lineHeight 1.2.
+
+- **About** (heading "Behind FranklinAI", two lines via `<br />`, lineHeight 1.1, "Behind Franklin" blue, **"AI" white**): headshot `public/david.png`, 120px circle, objectFit cover, **margin '14px auto 10px'**, 3px border rgba(96,165,250,0.3); "David Peterson" (white, marginTop 0); then the bio.
+
+- **V99** (2026-11-29) — glowpt.app names the niche too: the pitch sentence is now word-identical on all four surfaces (doc only here; glowpt same day).
 
 # 0tt. LINES REPLACED IN V103 (2026-12-01): How It Works becomes three one-sentence steps; the feature list moves to Custom Apps; the whisper line removed; the V98 Change History line retired from the last five
 
