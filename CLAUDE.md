@@ -1,4 +1,4 @@
-# FranklinAI — Project Instructions (Version 105, Current)
+# FranklinAI — Project Instructions (Version 106, Current)
 
 > **READ THIS FILE BEFORE MAKING ANY CHANGE TO THIS REPO.** Read all of it, not just the section you think applies. **If a value looks arbitrary, it is almost certainly hand-tuned and documented here. Look it up first.** A morning was once lost re-deriving a footer geometry this file already specified.
 
@@ -11,7 +11,7 @@
 - **Live:** franklinaisolutions.com on **AWS Amplify** (account `franklinai-web`), DNS in **Route 53**, David's Microsoft 365 mail intact. **The Operator** signup wired to **Kit form `9962049`**, double opt-in ON; Kit sends as the domain, on the **Creator plan, monthly** since 2026-10-14.
 - **Next (David, 2026-10-27):** **Issue 2, 2026-11-17** (dates live in the Calendar; Issues 3 and 4 slid with it). **Send-day routine, every issue:** Kit broadcast → publish to the newsletter site → **Code updates `LATEST_ISSUE_URL` in `App.jsx`** → David posts the Reel from @franklinaisolutions (confirm Instagram's AI label). Between issues: one Instagram post a week, a carousel and a static alternating, built in the Reel kit, never a site matter. **Every email comes from "FranklinAI"** and signs off "David Peterson" over the company name.
 - **Issue 1 of The Operator: SENT 2026-10-20** (broadcast `26443173`) to all 3 subscribers, published at `https://franklinai.kit.com/posts/you-re-running-an-insurance-practice-with-cash-model-marketing` (the slug Kit derives from the subject); its Reel posted the same day. **Cadence is monthly as of 2026-10-03.**
-- **Measured at V105:** `App.jsx` is **878 lines**; GlowPT's `$275` sits at **line 143**, Monthly Care's `$350` at **line 567**.
+- **Measured at V106:** `App.jsx` is **878 lines**; GlowPT's `$275` sits at **line 143**, Monthly Care's `$350` at **line 567**.
 - **Older narrative is in `docs/history.md`:** the full V91 text before the V92 trim is section 0ii; V12 to V57 are section 1. **Do not start a "remains in force" chain.**
 
 ---
@@ -167,7 +167,7 @@ FranklinAI builds custom web apps and tools for businesses — web apps, interna
 *The Operator* has **its own card** between Hero and Available: **a card, not a "strip"** (the component keeps the legacy name `NewsletterStrip`; no "quiet strip" sizing), **never a product card, never on the Available card.** Both masthead lines upright:
 - **Header "Newsletter"** — blue `card-heading`, `clamp(36px, 5.5vw, 58px)`, `lineHeight: '1.2'`, `marginBottom: '12px'`.
 - **Subhead "The Operator"** — white Playfair, `clamp(30px, 5vw, 35px)`, 800, `lineHeight: '1.1'`, `marginTop: '0'`, `marginBottom: '14px'`.
-- **Description** (Inter 15px, #8892a4, `marginTop: '0'`, `marginBottom: '18px'`, `lineHeight: '1.5'`): **"A monthly newsletter for physical therapy practices that takes a look at what's going on in your practice and what to do about it."** (David, 2026-10-04). **It appears twice, word for word (card and `NewsletterModal`); they move together.** "about" and "it." are joined by `&nbsp;` so "it." never sits alone on iPhone portrait. `grep -c "A monthly newsletter for physical therapy practices"` → **2**.
+- **Description** (Inter 16px, #8892a4, `marginTop: '0'`, `marginBottom: '18px'`, `lineHeight: '1.7'`): **"A monthly newsletter for physical therapy practices that takes a look at what's going on in your practice and what to do about it."** (David, 2026-10-04). **It appears twice, word for word (card and `NewsletterModal`); they move together.** "about" and "it." are joined by `&nbsp;` so "it." never sits alone on iPhone portrait. `grep -c "A monthly newsletter for physical therapy practices"` → **2**.
 - **Action:** one ghost button **"Subscribe for Free"** (`btn btn--ghost`, `marginTop: '0'`) opening `NewsletterModal`. **No email field on the card** (an inline field was a dead click; V39 reversed V28); **do not re-propose it unless David asks.**
 
 **`NewsletterModal`** (the fourth modal): title **"The Operator"**, subline **"Free to subscribe."** (Inter 14px/600/#8899b0), the same description, then a `borderTop` divider wrapping a **`<form>`**: an email input (cream #f0e6d3 on rgba(255,255,255,0.04), 1px border rgba(96,165,250,0.3), 8px radius, **16px font to prevent iOS zoom**, `WebkitAppearance: 'none'`, flex `1 1 220px`, maxWidth 280px, 44px tall, **`name="email_address"`, `required`**) and the ghost Subscribe button (**`type="submit"`**). Under it, **"Then check your email to confirm."** (Inter 14px, #8892a4, marginTop 12px, centered), **hidden once the success line shows**; then the shared bottom Close. **The 44px alignment fix:** `height`/`minHeight: '44px'`, `boxSizing: 'border-box'`, `display: 'inline-flex'`, centering, and **`marginTop: '0'`** (cancels `.btn`'s `margin-top: 8px`); keep all of them.
@@ -303,7 +303,7 @@ github.com/besoulful-design/franklinai-v2 · local path `~/Downloads/franklinai-
 | Section card headings (all seven, incl. "Newsletter") | Playfair Display | 800 | **clamp(36px, 5.5vw, 58px)**, blue, **lineHeight 1.2** (About 1.1), **marginBottom 12px** |
 | — "Behind FranklinAI" | Playfair Display | 800 | two lines via `<br />`, lineHeight 1.1; "Behind Franklin" blue, **"AI" white** |
 | Secondary sub-titles (incl. "The Operator") | Playfair Display | 700–800 | **clamp(30px, 5vw, 35px)**, **all white** |
-| Product teaser | Inter (card-text) | 400 | 16px, #8892a4 |
+| Card body text (all seven cards) | Inter | 400 | **16px, #8892a4, line-height 1.7 on every card** (David, 2026-12-02: three sizes read as different fonts). Four cards get it from `.card-text`; How It Works and Pricing from an inline `fontSize: '16px', lineHeight: '1.7'` on each `step-item__text`; the Newsletter description inline. ⚠️ **The 1.7 line spacing is NOT approved: see Open Items.** |
 | Ghost buttons | Inter (btn--ghost) | 600–700 | 15px, **title case, no period** |
 | Price numbers / descriptors | Playfair Display | 700 | **27.7px** / 20px, blue |
 | Modal titles | Playfair Display | — | `.modal__title`, marginTop 6px |
@@ -570,6 +570,7 @@ Edit the GlowPT repo from here (or this repo from there) only when **David asks 
 | **Guide download name on iPhone Safari — WITH KIT** | Kit delivers the guide (`293598`); **our own S3 link: never again** (David). Safari on an iPhone names the PDF from the URL (Kit's storage key, `5lkoia3rv1pwvcjxzfya8eky39cb`); a Mac and iPhone Chrome keep the right name. Download links last 5 minutes (`X-Amz-Expires=300`; a later share shows `SignatureDoesNotMatch`); tapping the receipt's Download again always works. Reported to Kit (escalated to the product team): **any fix is Kit's; record their answer here.** No workarounds or extra copy in the emails. Leftover: an unpublished "Go to URL" product `293717`. |
 | **Fictitious-name registration** | Raised 2026-09-01, not acted on. Both sites lead with "FranklinAI" while the entity is FranklinAI Solutions LLC; PA generally requires a fictitious-name registration. **Nobody involved is a lawyer; nothing changed on this basis.** A cheap question for the open attorney engagement. |
 | **PA sales tax on the guide — DAVID** | Decided 2026-10-19: pay it out of the $37 (see Kit). Open until the PA license (myPATH) exists and the accountant has answered tax-included pricing and the filing schedule. No copy or code change. |
+| **Card body line spacing — NEXT SESSION** | `7dff4c1` put all seven cards' body text on 16px / line-height 1.7 (27.2px). **David, same evening: the looser lines "look awful".** Before it, Newsletter was 15px / 1.5 and How It Works and Pricing 15px / 1.65; Available, Custom Work, About and Let's Build were already 16px / 1.7 and he read those as fine, so ask which cards he means before changing anything. Whatever is chosen, **all seven keep one size and one line spacing**; the four `.card-text` cards would need an inline `lineHeight` (no `global.css` edits). Separate, untouched: the 300px desktop column on How It Works and Pricing; the `/confirmed` sentence, still 15px. |
 
 ---
 
@@ -577,9 +578,9 @@ Edit the GlowPT repo from here (or this repo from there) only when **David asks 
 
 *One line per version, last five here. V58–V91 are in `docs/history.md` section 0ii (the full V91 text); V12–V57 in section 1.*
 
+- **V106** (2026-12-02) — Body text is 16px at line-height 1.7 on all seven cards (`7dff4c1`); **the size is wanted, the looser lines are not**, and David will fix the line spacing in a new session (Open Items).
 - **V105** (2026-12-02) — How It Works reworded so every step fits a website as well as an app; Grow ends "as your needs change"; the card stays (`02bff87`; confirmed by David on his phone).
 - **V104** (2026-12-02) — Every card heading has a flat 12px beneath it, as Available had; the About photo sits 18px below its heading (`759cfd8`; confirmed by David on his phone).
 - **V103** (2026-12-01) — How It Works is three one-sentence steps opening on "We"; the feature list moved from Build to Custom Apps; the Custom Apps whisper line and "No pitch decks" removed (`9e3d4e8`, `841764a`, `5a3c202`; confirmed by David on his phone).
 - **V102** (2026-12-01) — The pricing card's heading is "Pricing"; the care label is "Custom Apps"; "needs." and "terms." can no longer strand in How It Works (`f6a7e88`, `2f6049e`; all three confirmed by David on his phone).
-- **V101** (2026-12-01) — Custom Pricing gains a Websites rung (from $3,500) above Custom Apps (was "The Build"); Monthly Care shows $125 and $350; How It Works' Build step names websites (`f3cc93a`; claude.ai's handoff banked).
 - **V92** (2026-10-25) — **Trimmed from 115,100 bytes** (David's go-ahead): full V91 text banked verbatim (`docs/history.md` 0ii); finished Open Items, Change History before V88 and narratives archived; duplicates merged (the inline-styles table into Nav and Footer; Header Sizing and the nav/footer/newsletter type rows into their sections); every value, copy string, ID and rule kept, probed by name; the trim line lowered to ~100 KB (~80 KB was proposed, but the trimmed file is about 85 KB).

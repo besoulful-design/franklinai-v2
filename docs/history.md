@@ -15,6 +15,7 @@ section of CLAUDE.md, copied from the GlowPT repo's 2026-09-12 trim.
 **Sections, newest bank first.** When a later trim banks more, add a new numbered
 section ABOVE section 1 and say what it holds.
 
+0ww. Lines replaced in V106 (card body text 16px on all seven cards), plus the V101 Change History line.
 0vv. Lines replaced in V105 (How It Works reworded to fit a website too), plus the V100 Change History line.
 0uu. Lines replaced in V104 (12px under every card heading), plus the V99 Change History line.
 0tt. Lines replaced in V103 (How It Works rewritten as three one-sentence steps; Custom Apps text), plus the V98 Change History line.
@@ -60,6 +61,18 @@ section ABOVE section 1 and say what it holds.
 3. `CLAUDE-MD-TRIM-HANDOFF.md`, the note that started the V58 trim.
 
 ---
+
+# 0ww. LINES REPLACED IN V106 (2026-12-02): card body text set to 16px / 1.7 on all seven cards; the V101 Change History line retired from the last five
+
+# FranklinAI — Project Instructions (Version 105, Current)
+
+- **Measured at V105:** `App.jsx` is **878 lines**; GlowPT's `$275` sits at **line 143**, Monthly Care's `$350` at **line 567**.
+
+| Product teaser | Inter (card-text) | 400 | 16px, #8892a4 |
+
+- **Description** (Inter 15px, #8892a4, `marginTop: '0'`, `marginBottom: '18px'`, `lineHeight: '1.5'`): **"A monthly newsletter for physical therapy practices that takes a look at what's going on in your practice and what to do about it."** (David, 2026-10-04). **It appears twice, word for word (card and `NewsletterModal`); they move together.** "about" and "it." are joined by `&nbsp;` so "it." never sits alone on iPhone portrait. `grep -c "A monthly newsletter for physical therapy practices"` → **2**.
+
+- **V101** (2026-12-01) — Custom Pricing gains a Websites rung (from $3,500) above Custom Apps (was "The Build"); Monthly Care shows $125 and $350; How It Works' Build step names websites (`f3cc93a`; claude.ai's handoff banked).
 
 # 0vv. LINES REPLACED IN V105 (2026-12-02): How It Works reworded so each step fits a website as well as an app; the V100 Change History line retired from the last five
 
