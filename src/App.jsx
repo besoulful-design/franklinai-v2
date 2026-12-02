@@ -393,7 +393,7 @@ function NewsletterStrip() {
           <p style={{ fontFamily: "'Playfair Display', serif", fontSize: 'clamp(30px, 5vw, 35px)', fontWeight: '800', color: '#ffffff', marginTop: '0', marginBottom: '14px', lineHeight: '1.1' }}>
             The Operator
           </p>
-          <p style={{ fontFamily: "'Inter', sans-serif", fontSize: '15px', color: '#8892a4', marginTop: '0', marginBottom: '18px', lineHeight: '1.5' }}>
+          <p style={{ fontFamily: "'Inter', sans-serif", fontSize: '16px', color: '#8892a4', marginTop: '0', marginBottom: '18px', lineHeight: '1.7' }}>
             A monthly newsletter for physical therapy practices that takes a look at what's going on in your practice and what to do about&nbsp;it.
           </p>
           <button type="button" className="btn btn--ghost" onClick={() => setNewsletterOpen(true)} style={{ marginTop: '0' }}>
@@ -473,7 +473,7 @@ function HowItWorks() {
                 <div style={{ marginBottom: '10px', textAlign: 'center' }}>
                   <h3 className="step-item__title" style={{ fontSize: 'clamp(30px, 5vw, 35px)', textAlign: 'center' }}>{step.title}</h3>
                 </div>
-                <p className="step-item__text">{step.text}</p>
+                <p className="step-item__text" style={{ fontSize: '16px', lineHeight: '1.7' }}>{step.text}</p>
               </div>
             ))}
           </div>
@@ -599,7 +599,7 @@ function Pricing() {
                     </p>
                   )}
                 </div>
-                <p className="step-item__text">{tier.text}</p>
+                <p className="step-item__text" style={{ fontSize: '16px', lineHeight: '1.7' }}>{tier.text}</p>
               </div>
             ))}
           </div>
