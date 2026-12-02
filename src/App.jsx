@@ -393,7 +393,7 @@ function NewsletterStrip() {
           <p style={{ fontFamily: "'Playfair Display', serif", fontSize: 'clamp(30px, 5vw, 35px)', fontWeight: '800', color: '#ffffff', marginTop: '0', marginBottom: '14px', lineHeight: '1.1' }}>
             The Operator
           </p>
-          <p style={{ fontFamily: "'Inter', sans-serif", fontSize: '16px', color: '#8892a4', marginTop: '0', marginBottom: '18px', lineHeight: '1.7' }}>
+          <p style={{ fontFamily: "'Inter', sans-serif", fontSize: '16px', color: '#8892a4', marginTop: '0', marginBottom: '18px', lineHeight: '1.5' }}>
             A monthly newsletter for physical therapy practices that takes a look at what's going on in your practice and what to do about&nbsp;it.
           </p>
           <button type="button" className="btn btn--ghost" onClick={() => setNewsletterOpen(true)} style={{ marginTop: '0' }}>
@@ -420,7 +420,7 @@ function AvailableForPractice() {
           <h3 style={{ fontFamily: "'Playfair Display', serif", fontWeight: '800', fontSize: 'clamp(30px, 5vw, 35px)', color: '#ffffff', lineHeight: '1.2', marginTop: '12px', marginBottom: '10px' }}>
             What Your Practice Actually Sells
           </h3>
-          <p className="card-text" style={{ marginBottom: '0' }}>
+          <p className="card-text" style={{ marginBottom: '0', lineHeight: '1.5' }}>
             A guide for owners running two business models in one building, an insurance practice and a cash practice, and making them work together.
           </p>
           <button className="btn btn--ghost" onClick={() => setEbookOpen(true)} style={{ marginTop: '16px' }}>
@@ -429,7 +429,7 @@ function AvailableForPractice() {
           <h3 style={{ fontFamily: "'Playfair Display', serif", fontWeight: '800', fontSize: 'clamp(30px, 5vw, 35px)', color: '#ffffff', lineHeight: '1.2', marginTop: '28px', marginBottom: '10px' }}>
             GlowPT
           </h3>
-          <p className="card-text">
+          <p className="card-text" style={{ lineHeight: '1.5' }}>
             The GlowPT app helps physical therapy patients stay engaged between visits and finish their plans of care.
           </p>
           <button className="btn btn--ghost" onClick={() => setGlowOpen(true)} style={{ marginTop: '16px' }}>
@@ -473,7 +473,7 @@ function HowItWorks() {
                 <div style={{ marginBottom: '10px', textAlign: 'center' }}>
                   <h3 className="step-item__title" style={{ fontSize: 'clamp(30px, 5vw, 35px)', textAlign: 'center' }}>{step.title}</h3>
                 </div>
-                <p className="step-item__text" style={{ fontSize: '16px', lineHeight: '1.7' }}>{step.text}</p>
+                <p className="step-item__text" style={{ fontSize: '16px', lineHeight: '1.5' }}>{step.text}</p>
               </div>
             ))}
           </div>
@@ -529,7 +529,7 @@ function CustomWork() {
         <div className="site-card" style={{ paddingTop: '16px', paddingBottom: '24px' }}>
           <h2 className="card-heading" style={{ fontSize: 'clamp(36px, 5.5vw, 58px)', marginBottom: '12px', lineHeight: '1.2' }}>Custom Work</h2>
           <h3 className="card-title" style={{ fontSize: 'clamp(30px, 5vw, 35px)' }}>McKenzie Arm Care</h3>
-          <p className="card-text">
+          <p className="card-text" style={{ lineHeight: '1.5' }}>
             A custom patient-care portal for a clinician who needed more than a
             spreadsheet. Patient journaling, symptom tracking, in-app messaging,
             and smart admin alerts.
@@ -599,7 +599,7 @@ function Pricing() {
                     </p>
                   )}
                 </div>
-                <p className="step-item__text" style={{ fontSize: '16px', lineHeight: '1.7' }}>{tier.text}</p>
+                <p className="step-item__text" style={{ fontSize: '16px', lineHeight: '1.5' }}>{tier.text}</p>
               </div>
             ))}
           </div>
@@ -629,12 +629,12 @@ function About() {
             }}
           />
           <h3 className="card-title" style={{ marginTop: '0', fontSize: 'clamp(30px, 5vw, 35px)', color: '#ffffff' }}>David Peterson</h3>
-          <p className="card-text">
+          <p className="card-text" style={{ lineHeight: '1.5' }}>
             David has spent decades building systems and processes in both
             nonprofit and for-profit businesses, across healthcare, research,
             and education.
           </p>
-          <p className="card-text">
+          <p className="card-text" style={{ lineHeight: '1.5' }}>
             That experience is what FranklinAI is built on. Custom apps and tools
             are the next step in work he's been doing his whole career, now with
             better technology and a clear focus on what a business needs.
@@ -651,7 +651,7 @@ function DiscoveryCTA() {
       <div className="container">
         <div className="site-card" style={{ paddingTop: '16px', paddingBottom: '24px' }}>
           <h2 className="card-heading" style={{ fontSize: 'clamp(36px, 5.5vw, 58px)', marginBottom: '12px', lineHeight: '1.2' }}>Let's Build</h2>
-          <p className="card-text">
+          <p className="card-text" style={{ lineHeight: '1.5' }}>
             Every project starts with a conversation. Tell us what you need or what's not working,
             and we'll figure out what to build.
           </p>
