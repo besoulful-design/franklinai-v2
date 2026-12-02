@@ -15,6 +15,7 @@ section of CLAUDE.md, copied from the GlowPT repo's 2026-09-12 trim.
 **Sections, newest bank first.** When a later trim banks more, add a new numbered
 section ABOVE section 1 and say what it holds.
 
+0vv. Lines replaced in V105 (How It Works reworded to fit a website too), plus the V100 Change History line.
 0uu. Lines replaced in V104 (12px under every card heading), plus the V99 Change History line.
 0tt. Lines replaced in V103 (How It Works rewritten as three one-sentence steps; Custom Apps text), plus the V98 Change History line.
 0ss. Lines replaced in V102 (heading "Pricing", label "Custom Apps", joined last words), plus the V97 Change History line.
@@ -59,6 +60,16 @@ section ABOVE section 1 and say what it holds.
 3. `CLAUDE-MD-TRIM-HANDOFF.md`, the note that started the V58 trim.
 
 ---
+
+# 0vv. LINES REPLACED IN V105 (2026-12-02): How It Works reworded so each step fits a website as well as an app; the V100 Change History line retired from the last five
+
+# FranklinAI — Project Instructions (Version 104, Current)
+
+- **Measured at V104:** `App.jsx` is **878 lines**; GlowPT's `$275` sits at **line 143**, Monthly Care's `$350` at **line 567**.
+
+- **How It Works** (capital I, always): three steps, Discovery / Build / Grow; no step numbers rendered; step-stack `marginTop: '0'`; step title wrapper marginBottom 10px; copy broadly worded. **One sentence each, every one opening on "We" and a verb, in order of time** (David, 2026-12-01, replacing the two-sentence form: the steps opened three different ways and named the product three different ways): **Discovery** "We start with a free call to understand how your business runs, what's slowing you down, and what to build."; **Build** "We build your website or custom app around how your team actually works."; **Grow** "After launch, we can handle hosting and maintenance, and add new features one at a time as your business grows." **"can handle", because Monthly Care is optional**; "custom app" is the pricing card's wording. **Rejected, do not bring back:** "No pitch decks, just a real conversation."; "could solve"; "on your terms"; "purpose-built web app". **The last two words of each step are joined by a non-breaking space (`\u00a0`: "to build.", "actually works.", "business grows.")** so no last word sits alone on a phone (David saw "needs." and "terms." stranded).
+
+- **V100** (2026-12-01) — Footer dial `-19px` → `-18px` at David's word, approved by his eye on the live site (`ae821d0`).
 
 # 0uu. LINES REPLACED IN V104 (2026-12-02): every card heading gets a flat 12px bottom margin; the About photo's top margin becomes 18px; the V99 Change History line retired from the last five
 
