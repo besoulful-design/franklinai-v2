@@ -60,7 +60,7 @@ function InstagramGlyph({ size = 22 }) {
 
 function EmailOption({ style }) {
   return (
-    <p style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '15px', color: '#8892a4', marginTop: '18px', ...style }}>
+    <p style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '16px', color: '#8892a4', marginTop: '18px', ...style }}>
       Not ready to schedule?<br />
       <a href="mailto:david@franklinaisolutions.com" style={{ color: '#60a5fa', textDecoration: 'none', fontWeight: '600' }}>
         Email
@@ -76,7 +76,7 @@ function EmailOption({ style }) {
 function ModalCloseButton({ onClose }) {
   return (
     <div style={{ textAlign: 'center', marginTop: '24px' }}>
-      <button type="button" onClick={onClose} style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '13px', fontWeight: '600', color: '#8892a4', background: 'transparent', border: '1px solid rgba(136, 146, 164, 0.35)', borderRadius: '12px', padding: '10px 20px', cursor: 'pointer' }}>
+      <button type="button" onClick={onClose} style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '14px', fontWeight: '600', color: '#8892a4', background: 'transparent', border: '1px solid rgba(136, 146, 164, 0.35)', borderRadius: '12px', padding: '10px 20px', cursor: 'pointer' }}>
         Close
       </button>
     </div>
@@ -93,7 +93,7 @@ function ModalFeatureList({ features, last = false }) {
       {features.map((f, i) => (
         <div key={i} style={{ display: 'flex', alignItems: 'flex-start', gap: '10px', marginBottom: i < features.length - 1 ? '12px' : '0' }}>
           <span style={{ color: '#60a5fa', fontWeight: '700', flexShrink: 0, lineHeight: '1.5' }} aria-hidden="true">&#10003;</span>
-          <span style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '15px', color: '#f0e6d3', lineHeight: '1.5' }}>{f}</span>
+          <span style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '16px', color: '#f0e6d3', lineHeight: '1.5' }}>{f}</span>
         </div>
       ))}
     </div>
@@ -130,10 +130,10 @@ function GlowPTModal({ onClose }) {
           &#x2715;
         </button>
         <h2 className="modal__title" style={{ marginTop: '6px' }}>GlowPT</h2>
-        <p style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '14px', fontWeight: '600', color: '#8899b0', marginBottom: '16px' }}>
+        <p style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '15px', fontWeight: '600', color: '#8899b0', marginBottom: '16px' }}>
           Sign up online, or book a call first.
         </p>
-        <p className="modal__text" style={{ fontFamily: "'Source Sans 3', sans-serif" }}>
+        <p className="modal__text" style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '17px' }}>
           The GlowPT app helps physical therapy patients stay engaged between visits
           and finish their plans of&nbsp;care.
         </p>
@@ -148,11 +148,11 @@ function GlowPTModal({ onClose }) {
               (/onboard), so it never lands on a page showing a duplicate button.
               Styles were NOT flipped with the order: the filled style stays exclusive
               to the discovery call, site-wide. Only the order changed. */}
-          <a href="https://glowpt.app/onboard" target="_blank" rel="noopener noreferrer" className="btn btn--ghost" style={{ fontFamily: "'Source Sans 3', sans-serif", padding: '10px 20px', fontSize: '13px' }}>
+          <a href="https://glowpt.app/onboard" target="_blank" rel="noopener noreferrer" className="btn btn--ghost" style={{ fontFamily: "'Source Sans 3', sans-serif", padding: '10px 20px', fontSize: '14px' }}>
             Bring GlowPT to Your Clinic
           </a>
           <div style={{ marginTop: '12px' }}>
-            <a href="https://cal.com/david-peterson-40s7lw/free-discovery-call" target="_blank" rel="noopener noreferrer" className="btn btn--primary" style={{ fontFamily: "'Source Sans 3', sans-serif", padding: '10px 20px', fontSize: '13px', marginTop: '0' }}>
+            <a href="https://cal.com/david-peterson-40s7lw/free-discovery-call" target="_blank" rel="noopener noreferrer" className="btn btn--primary" style={{ fontFamily: "'Source Sans 3', sans-serif", padding: '10px 20px', fontSize: '14px', marginTop: '0' }}>
               Book a Free Discovery Call
             </a>
           </div>
@@ -177,30 +177,30 @@ function EbookModal({ onClose }) {
           &#x2715;
         </button>
         <h2 className="modal__title" style={{ marginTop: '6px' }}>What Your Practice Actually Sells</h2>
-        <p className="modal__text" style={{ fontFamily: "'Source Sans 3', sans-serif" }}>
+        <p className="modal__text" style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '17px' }}>
           The marketing pushes the premium programs, the packages, the specialty
           work, the thing that looks good on a flyer. The money arrives when a
           patient finishes a plan of care, visit after visit, over weeks. Those
           are two different businesses.
         </p>
-        <p className="modal__text" style={{ fontFamily: "'Source Sans 3', sans-serif" }}>
+        <p className="modal__text" style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '17px' }}>
           You are running both. Most practices are. And the two are pulling
           against each other in every role in the building, because your team is
           being asked to sell advanced care and get patients to the end of their
           care at the same time, with nobody telling them which one wins when
           they collide.
         </p>
-        <p className="modal__text" style={{ fontFamily: "'Source Sans 3', sans-serif" }}>
+        <p className="modal__text" style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '17px' }}>
           This guide walks you through the fix: decide what your practice
           actually is, then say it in one sentence your whole team can repeat.
           Not a tactic, not a tool. The one thing that lets everything else line
           up behind it.
         </p>
         <div style={{ borderTop: '1px solid rgba(96, 165, 250, 0.12)', paddingTop: '24px', textAlign: 'center' }}>
-          <a href="https://franklinai.kit.com/products/what-your-practice-actually-sells" target="_blank" rel="noopener noreferrer" className="btn btn--ghost" style={{ fontFamily: "'Source Sans 3', sans-serif", padding: '12px 26px', fontSize: '15px', marginTop: '0' }}>
+          <a href="https://franklinai.kit.com/products/what-your-practice-actually-sells" target="_blank" rel="noopener noreferrer" className="btn btn--ghost" style={{ fontFamily: "'Source Sans 3', sans-serif", padding: '12px 26px', fontSize: '16px', marginTop: '0' }}>
             Buy the Guide · $37
           </a>
-          <p style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '14px', color: '#8892a4', lineHeight: '1.5', marginTop: '12px', marginBottom: '0' }}>
+          <p style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '15px', color: '#8892a4', lineHeight: '1.5', marginTop: '12px', marginBottom: '0' }}>
             A downloadable PDF.
           </p>
         </div>
@@ -241,10 +241,10 @@ function Hero() {
           <h1 className="hero__headline" style={{ color: '#ffffff', fontSize: 'clamp(37.5px, 5.75vw, 57.5px)', marginBottom: '10px' }}>
             Built for<br />Your Practice
           </h1>
-          <p style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '16.5px', color: '#8892a4', marginTop: '0', marginBottom: 'clamp(4px, 1vw, 8px)' }}>
+          <p style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '17px', color: '#8892a4', marginTop: '0', marginBottom: 'clamp(4px, 1vw, 8px)' }}>
             Built to Handle HIPAA
           </p>
-          <a href="https://cal.com/david-peterson-40s7lw/free-discovery-call" target="_blank" rel="noopener noreferrer" className="btn btn--primary" style={{ fontFamily: "'Source Sans 3', sans-serif", padding: '11px 22px', fontSize: '14px' }}>
+          <a href="https://cal.com/david-peterson-40s7lw/free-discovery-call" target="_blank" rel="noopener noreferrer" className="btn btn--primary" style={{ fontFamily: "'Source Sans 3', sans-serif", padding: '11px 22px', fontSize: '15px' }}>
             Book a Free Discovery Call
           </a>
         </div>
@@ -318,16 +318,16 @@ function NewsletterModal({ onClose }) {
           &#x2715;
         </button>
         <h2 className="modal__title" style={{ marginTop: '6px' }}>The Operator</h2>
-        <p style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '14px', fontWeight: '600', color: '#8899b0', marginBottom: '16px' }}>
+        <p style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '15px', fontWeight: '600', color: '#8899b0', marginBottom: '16px' }}>
           Free to subscribe.
         </p>
-        <p className="modal__text" style={{ fontFamily: "'Source Sans 3', sans-serif" }}>
+        <p className="modal__text" style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '17px' }}>
           A monthly newsletter for physical therapy practices that takes a look at what's going on in your practice and what to do about&nbsp;it.
         </p>
         {/* Signup form. JS-handled submit to Kit (a plain POST would navigate away and destroy the modal). */}
         <div style={{ borderTop: '1px solid rgba(96, 165, 250, 0.12)', paddingTop: '24px' }}>
           {status === 'success' ? (
-            <p role="status" style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '15px', color: '#f0e6d3', lineHeight: '1.5', minHeight: '44px', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0' }}>
+            <p role="status" style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '16px', color: '#f0e6d3', lineHeight: '1.5', minHeight: '44px', display: 'flex', alignItems: 'center', justifyContent: 'center', margin: '0' }}>
               Almost there. Check your email to confirm.
             </p>
           ) : (
@@ -343,7 +343,7 @@ function NewsletterModal({ onClose }) {
               aria-label="Your email address"
               style={{
                 fontFamily: "'Source Sans 3', sans-serif",
-                fontSize: '16px',
+                fontSize: '17px',
                 color: '#f0e6d3',
                 background: 'rgba(255, 255, 255, 0.04)',
                 border: '1px solid rgba(96, 165, 250, 0.3)',
@@ -358,18 +358,18 @@ function NewsletterModal({ onClose }) {
                 maxWidth: '280px'
               }}
             />
-            <button type="submit" disabled={submitting} className="btn btn--ghost" style={{ fontFamily: "'Source Sans 3', sans-serif", height: '44px', minHeight: '44px', boxSizing: 'border-box', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', marginTop: '0' }}>
+            <button type="submit" disabled={submitting} className="btn btn--ghost" style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '16px', height: '44px', minHeight: '44px', boxSizing: 'border-box', display: 'inline-flex', alignItems: 'center', justifyContent: 'center', marginTop: '0' }}>
               {submitting ? 'Subscribing…' : 'Subscribe for Free'}
             </button>
           </form>
           )}
           {status !== 'success' && (
-            <p style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '14px', color: '#8892a4', lineHeight: '1.5', textAlign: 'center', marginTop: '12px', marginBottom: '0' }}>
+            <p style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '15px', color: '#8892a4', lineHeight: '1.5', textAlign: 'center', marginTop: '12px', marginBottom: '0' }}>
               Then check your email to confirm.
             </p>
           )}
           {status === 'error' && (
-            <p role="alert" style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '14px', color: '#8899b0', lineHeight: '1.5', textAlign: 'center', marginTop: '12px', marginBottom: '0' }}>
+            <p role="alert" style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '15px', color: '#8899b0', lineHeight: '1.5', textAlign: 'center', marginTop: '12px', marginBottom: '0' }}>
               {errorMessage}
             </p>
           )}
@@ -393,10 +393,10 @@ function NewsletterStrip() {
           <p style={{ fontFamily: "'Playfair Display', serif", fontSize: 'clamp(30px, 5vw, 35px)', fontWeight: '800', color: '#ffffff', marginTop: '0', marginBottom: '14px', lineHeight: '1.1' }}>
             The Operator
           </p>
-          <p style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '16.5px', color: '#8892a4', marginTop: '0', marginBottom: '18px', lineHeight: '1.5' }}>
+          <p style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '17px', color: '#8892a4', marginTop: '0', marginBottom: '18px', lineHeight: '1.5' }}>
             A monthly newsletter for physical therapy practices that takes a look at what's going on in your practice and what to do about&nbsp;it.
           </p>
-          <button type="button" className="btn btn--ghost" onClick={() => setNewsletterOpen(true)} style={{ fontFamily: "'Source Sans 3', sans-serif", marginTop: '0' }}>
+          <button type="button" className="btn btn--ghost" onClick={() => setNewsletterOpen(true)} style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '16px', marginTop: '0' }}>
             Subscribe for Free
           </button>
         </div>
@@ -420,19 +420,19 @@ function AvailableForPractice() {
           <h3 style={{ fontFamily: "'Playfair Display', serif", fontWeight: '800', fontSize: 'clamp(30px, 5vw, 35px)', color: '#ffffff', lineHeight: '1.2', marginTop: '12px', marginBottom: '10px' }}>
             What Your Practice Actually Sells
           </h3>
-          <p className="card-text" style={{ fontFamily: "'Source Sans 3', sans-serif", marginBottom: '0', fontSize: '16.5px', lineHeight: '1.5' }}>
+          <p className="card-text" style={{ fontFamily: "'Source Sans 3', sans-serif", marginBottom: '0', fontSize: '17px', lineHeight: '1.5' }}>
             A guide for owners running two business models in one building, an insurance practice and a cash practice, and making them work&nbsp;together.
           </p>
-          <button className="btn btn--ghost" onClick={() => setEbookOpen(true)} style={{ fontFamily: "'Source Sans 3', sans-serif", marginTop: '16px' }}>
+          <button className="btn btn--ghost" onClick={() => setEbookOpen(true)} style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '16px', marginTop: '16px' }}>
             More Info
           </button>
           <h3 style={{ fontFamily: "'Playfair Display', serif", fontWeight: '800', fontSize: 'clamp(30px, 5vw, 35px)', color: '#ffffff', lineHeight: '1.2', marginTop: '28px', marginBottom: '10px' }}>
             GlowPT
           </h3>
-          <p className="card-text" style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '16.5px', lineHeight: '1.5' }}>
+          <p className="card-text" style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '17px', lineHeight: '1.5' }}>
             The GlowPT app helps physical therapy patients stay engaged between visits and finish their plans of&nbsp;care.
           </p>
-          <button className="btn btn--ghost" onClick={() => setGlowOpen(true)} style={{ fontFamily: "'Source Sans 3', sans-serif", marginTop: '16px' }}>
+          <button className="btn btn--ghost" onClick={() => setGlowOpen(true)} style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '16px', marginTop: '16px' }}>
             More Info
           </button>
         </div>
@@ -473,7 +473,7 @@ function HowItWorks() {
                 <div style={{ marginBottom: '10px', textAlign: 'center' }}>
                   <h3 className="step-item__title" style={{ fontSize: 'clamp(30px, 5vw, 35px)', textAlign: 'center' }}>{step.title}</h3>
                 </div>
-                <p className="step-item__text" style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '16.5px', lineHeight: '1.5' }}>{step.text}</p>
+                <p className="step-item__text" style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '17px', lineHeight: '1.5' }}>{step.text}</p>
               </div>
             ))}
           </div>
@@ -506,7 +506,7 @@ function CaseStudyModal({ onClose }) {
           &#x2715;
         </button>
         <h2 className="modal__title" style={{ marginTop: '6px' }}>McKenzie Arm Care</h2>
-        <p className="modal__text" style={{ fontFamily: "'Source Sans 3', sans-serif" }}>
+        <p className="modal__text" style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '17px' }}>
           A custom patient-care web app built for a clinician who needed more
           than a spreadsheet and less than an enterprise system. Patients log in,
           journal their progress, track symptoms, and message their clinician directly.
@@ -529,12 +529,12 @@ function CustomWork() {
         <div className="site-card" style={{ paddingTop: '16px', paddingBottom: '24px' }}>
           <h2 className="card-heading" style={{ fontSize: 'clamp(36px, 5.5vw, 58px)', marginBottom: '12px', lineHeight: '1.2' }}>Custom Work</h2>
           <h3 className="card-title" style={{ fontSize: 'clamp(30px, 5vw, 35px)' }}>McKenzie Arm Care</h3>
-          <p className="card-text" style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '16.5px', lineHeight: '1.5' }}>
+          <p className="card-text" style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '17px', lineHeight: '1.5' }}>
             A custom patient-care portal for a clinician who needed more than a
             spreadsheet. Patient journaling, symptom tracking, in-app messaging,
             and smart admin alerts.
           </p>
-          <button className="btn btn--ghost" onClick={() => setOpen(true)} style={{ fontFamily: "'Source Sans 3', sans-serif", marginTop: '16px' }}>
+          <button className="btn btn--ghost" onClick={() => setOpen(true)} style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '16px', marginTop: '16px' }}>
             Case Study
           </button>
         </div>
@@ -583,7 +583,7 @@ function Pricing() {
                   {tier.prices ? (
                     tier.prices.map(line => (
                       <div key={line.label}>
-                        <p style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '15px', color: '#8892a4', lineHeight: '1.4', marginTop: '12px', marginBottom: '0' }}>
+                        <p style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '16px', color: '#8892a4', lineHeight: '1.4', marginTop: '12px', marginBottom: '0' }}>
                           {line.label}
                         </p>
                         <p style={{ fontFamily: "'Playfair Display', serif", fontWeight: '700', fontSize: '27.7px', color: '#60a5fa', margin: '0' }}>
@@ -599,7 +599,7 @@ function Pricing() {
                     </p>
                   )}
                 </div>
-                <p className="step-item__text" style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '16.5px', lineHeight: '1.5' }}>{tier.text}</p>
+                <p className="step-item__text" style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '17px', lineHeight: '1.5' }}>{tier.text}</p>
               </div>
             ))}
           </div>
@@ -629,12 +629,12 @@ function About() {
             }}
           />
           <h3 className="card-title" style={{ marginTop: '0', fontSize: 'clamp(30px, 5vw, 35px)', color: '#ffffff' }}>David Peterson</h3>
-          <p className="card-text" style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '16.5px', lineHeight: '1.5' }}>
+          <p className="card-text" style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '17px', lineHeight: '1.5' }}>
             David has spent decades building systems and processes in both
             nonprofit and for-profit businesses, across healthcare, research,
             and&nbsp;education.
           </p>
-          <p className="card-text" style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '16.5px', lineHeight: '1.5' }}>
+          <p className="card-text" style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '17px', lineHeight: '1.5' }}>
             That experience is what FranklinAI is built on. Custom apps and tools
             are the next step in work he's been doing his whole career, now with
             better technology and a clear focus on what a business&nbsp;needs.
@@ -651,11 +651,11 @@ function DiscoveryCTA() {
       <div className="container">
         <div className="site-card" style={{ paddingTop: '16px', paddingBottom: '24px' }}>
           <h2 className="card-heading" style={{ fontSize: 'clamp(36px, 5.5vw, 58px)', marginBottom: '12px', lineHeight: '1.2' }}>Let's Build</h2>
-          <p className="card-text" style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '16.5px', lineHeight: '1.5' }}>
+          <p className="card-text" style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '17px', lineHeight: '1.5' }}>
             Every project starts with a conversation. Tell us what you need or what's not working,
             and we'll figure out what to&nbsp;build.
           </p>
-          <a href="https://cal.com/david-peterson-40s7lw/free-discovery-call" target="_blank" rel="noopener noreferrer" className="btn btn--primary" style={{ fontFamily: "'Source Sans 3', sans-serif", marginTop: 'clamp(4px, 1vw, 8px)', padding: '11px 22px', fontSize: '14px' }}>
+          <a href="https://cal.com/david-peterson-40s7lw/free-discovery-call" target="_blank" rel="noopener noreferrer" className="btn btn--primary" style={{ fontFamily: "'Source Sans 3', sans-serif", marginTop: 'clamp(4px, 1vw, 8px)', padding: '11px 22px', fontSize: '15px' }}>
             Book a Free Discovery Call
           </a>
           <EmailOption />
@@ -828,14 +828,14 @@ function Confirmed() {
           <p style={{ fontFamily: "'Playfair Display', serif", fontSize: 'clamp(30px, 5vw, 35px)', fontWeight: '800', color: '#ffffff', marginTop: '0', marginBottom: '14px', lineHeight: '1.1' }}>
             The Operator
           </p>
-          <p style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '15px', color: '#8892a4', marginTop: '0', marginBottom: '18px', lineHeight: '1.5' }}>
+          <p style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '17px', color: '#8892a4', marginTop: '0', marginBottom: '18px', lineHeight: '1.5' }}>
             Thanks for confirming. You're on the list for The Operator. The next issue will come straight to your&nbsp;inbox.
           </p>
-          <a href="/" className="btn btn--ghost" style={{ fontFamily: "'Source Sans 3', sans-serif", marginTop: '0' }}>
+          <a href="/" className="btn btn--ghost" style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '16px', marginTop: '0' }}>
             Visit FranklinAI
           </a>
           <div style={{ marginTop: '12px' }}>
-            <a href={LATEST_ISSUE_URL} target="_blank" rel="noopener noreferrer" className="btn btn--ghost" style={{ fontFamily: "'Source Sans 3', sans-serif", marginTop: '0' }}>
+            <a href={LATEST_ISSUE_URL} target="_blank" rel="noopener noreferrer" className="btn btn--ghost" style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '16px', marginTop: '0' }}>
               Read the Latest Issue
             </a>
           </div>
