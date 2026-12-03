@@ -586,14 +586,14 @@ function Pricing() {
                         <p style={{ fontFamily: "'Source Sans 3', sans-serif", fontSize: '16px', color: '#8892a4', lineHeight: '1.4', marginTop: '12px', marginBottom: '0' }}>
                           {line.label}
                         </p>
-                        <p style={{ fontFamily: "'Playfair Display', serif", fontWeight: '700', fontSize: '27.7px', color: '#60a5fa', margin: '0' }}>
+                        <p style={{ fontFamily: "'Playfair Display', serif", fontWeight: '700', fontSize: '27.7px', color: '#60a5fa', lineHeight: '1.2', margin: '0', paddingBottom: '5.5px' }}>
                           {line.price}
                           <span style={{ fontSize: '20px' }}> {line.suffix}</span>
                         </p>
                       </div>
                     ))
                   ) : (
-                    <p style={{ fontFamily: "'Playfair Display', serif", fontWeight: '700', fontSize: '27.7px', color: '#60a5fa', marginTop: '4px' }}>
+                    <p style={{ fontFamily: "'Playfair Display', serif", fontWeight: '700', fontSize: '27.7px', color: '#60a5fa', lineHeight: '1.2', marginTop: '0', paddingBottom: '5.5px' }}>
                       {tier.pricePrefix && <span style={{ fontSize: '20px' }}>{tier.pricePrefix} </span>}
                       {tier.price}
                     </p>
