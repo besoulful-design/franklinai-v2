@@ -15,6 +15,7 @@ section of CLAUDE.md, copied from the GlowPT repo's 2026-09-12 trim.
 **Sections, newest bank first.** When a later trim banks more, add a new numbered
 section ABOVE section 1 and say what it holds.
 
+0yy. Lines replaced in V108 (card text 18px; Pricing figures tightened under their subheads), plus the V103 Change History line.
 0xx. Lines replaced in V107 (Source Sans 3; card text 17px / 1.5; buttons and pop-ups one size up), plus the closed card line-spacing Open Item and the V102 Change History line.
 0ww. Lines replaced in V106 (card body text 16px on all seven cards), plus the V101 Change History line.
 0vv. Lines replaced in V105 (How It Works reworded to fit a website too), plus the V100 Change History line.
@@ -62,6 +63,28 @@ section ABOVE section 1 and say what it holds.
 3. `CLAUDE-MD-TRIM-HANDOFF.md`, the note that started the V58 trim.
 
 ---
+
+# 0yy. LINES REPLACED IN V108 (2026-12-03): card text, the hero subline and the /confirmed sentence go to 18px; each Pricing figure tightened to about 11px under its subhead; the V103 Change History line retired from the last five
+
+# FranklinAI — Project Instructions (Version 107, Current)
+
+# FranklinAI — Project Instructions (Version 107, Current)
+
+- **Measured at V107:** `App.jsx` is **878 lines**; GlowPT's `$275` sits at **line 143**, Monthly Care's `$350` at **line 567**.
+
+- **Description** (Source Sans 3 17px, #8892a4, `marginTop: '0'`, `marginBottom: '18px'`, `lineHeight: '1.5'`): **"A monthly newsletter for physical therapy practices that takes a look at what's going on in your practice and what to do about it."** (David, 2026-10-04). **It appears twice, word for word (card and `NewsletterModal`); they move together.** "about" and "it." are joined by `&nbsp;` so "it." never sits alone on iPhone portrait. `grep -c "A monthly newsletter for physical therapy practices"` → **2**.
+
+| Hero trust subline | Source Sans 3 | 400 | 17px, #8892a4; **"Built to Handle HIPAA"**, title case, **no period**; marginTop 0, marginBottom clamp(4px, 1vw, 8px), no link |
+
+| Card body text (all seven cards) | Source Sans 3 | 400 | **17px, #8892a4, line-height 1.5 on every card**, set inline on each paragraph, overriding `.card-text` (16px / 1.7) and `.step-item__text` (15px / 1.65) (David, 2026-12-02: one size on all seven, because three sizes read as different fonts; 1.7 was too loose; 17px because Source Sans 3 runs small). The `/confirmed` sentence and the modal paragraphs (`.modal__text`, line-height 1.7 from CSS) are 17px too. |
+
+| Price numbers / descriptors | Playfair Display | 700 | **27.7px** / 20px, blue |
+
+- **Pricing** (heading "Pricing"): three tiers, step-stack `marginTop: '0'`: **Websites** (`pricePrefix: 'From'`, `$3,500`; text "A website or tool for your practice. One flat fee, set up front."), **Custom Apps** (`pricePrefix: 'From'`, `$10,000`; text "A full custom app, built around how your practice runs. User logins, admin tools, messaging, alerts, whatever the job needs. One flat fee, set up front."; the middle sentence came from the Build step, David, 2026-12-01; no subtext, and the `subtext` field is gone) and **Monthly Care** (a `prices` array of two lines; text "Optional. Covers hosting, maintenance, security, and updates."; "and updates." joined by `\u00a0`). **Both rungs close on the identical sentence** (`grep -c "One flat fee, set up front."` → **2**); **do not join "up" and "front."** (David, 2026-12-01: "up" belongs with "set"). "your practice" here names no niche. Single price line: Playfair 700, 27.7px, blue, marginTop 4px, wrapper marginBottom 6px. **Monthly Care's two price lines:** each a label ("Websites", "Custom Apps", title case at David's word; Source Sans 3 16px, #8892a4, lineHeight 1.4, marginTop 12px, marginBottom 0) with its price line directly under it (margin 0, suffix span 20px); wrapper marginBottom 10px before the text. ⚠️ **Monthly Care's `$350` is not GlowPT's price** (GlowPT is `$275`).
+
+**The `/confirmed` page** (where Kit sends a reader after confirming): **no nav** (David, 2026-10-16); the card leads, with `paddingTop: clamp(56px, 16vh, 160px)` above it, then the footer. The card copies the newsletter masthead (**Newsletter** / **The Operator**), then *"Thanks for confirming. You're on the list for The Operator. The next issue will come straight to your inbox."* (the welcome email's own sentences; 17px Source Sans 3, like the cards), then two ghost buttons: **Visit FranklinAI** (to `/`) and, second in a 12px wrapper, **Read the Latest Issue**, opening `LATEST_ISSUE_URL` (the newsletter-site post of the latest issue) in a new tab. **⛔ Update `LATEST_ISSUE_URL` each time an issue is sent** (Kit's "Congrats" screen after sending shows the post's link). `App()` chooses the page by path; **`npm run build` copies `dist/index.html` to `dist/confirmed/index.html`** so Amplify serves it with a 200 (its fallback served a 404 status). **Keep both.**
+
+- **V103** (2026-12-01) — How It Works is three one-sentence steps opening on "We"; the feature list moved from Build to Custom Apps; the Custom Apps whisper line and "No pitch decks" removed (`9e3d4e8`, `841764a`, `5a3c202`; confirmed by David on his phone).
 
 # 0xx. LINES REPLACED IN V107 (2026-12-02): card text, the hero subline, the pop-ups and the buttons move to Source Sans 3 and up a size; the card line-spacing Open Item closed; the V102 Change History line retired from the last five
 
