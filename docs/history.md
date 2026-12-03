@@ -15,6 +15,7 @@ section of CLAUDE.md, copied from the GlowPT repo's 2026-09-12 trim.
 **Sections, newest bank first.** When a later trim banks more, add a new numbered
 section ABOVE section 1 and say what it holds.
 
+0xx. Lines replaced in V107 (Source Sans 3; card text 17px / 1.5; buttons and pop-ups one size up), plus the closed card line-spacing Open Item and the V102 Change History line.
 0ww. Lines replaced in V106 (card body text 16px on all seven cards), plus the V101 Change History line.
 0vv. Lines replaced in V105 (How It Works reworded to fit a website too), plus the V100 Change History line.
 0uu. Lines replaced in V104 (12px under every card heading), plus the V99 Change History line.
@@ -61,6 +62,60 @@ section ABOVE section 1 and say what it holds.
 3. `CLAUDE-MD-TRIM-HANDOFF.md`, the note that started the V58 trim.
 
 ---
+
+# 0xx. LINES REPLACED IN V107 (2026-12-02): card text, the hero subline, the pop-ups and the buttons move to Source Sans 3 and up a size; the card line-spacing Open Item closed; the V102 Change History line retired from the last five
+
+# FranklinAI — Project Instructions (Version 106, Current)
+
+# FranklinAI — Project Instructions (Version 106, Current)
+
+- **Measured at V106:** `App.jsx` is **878 lines**; GlowPT's `$275` sits at **line 143**, Monthly Care's `$350` at **line 567**.
+
+"Book a Free Discovery Call" — hero card, GlowPT modal, Discovery CTA card. Never in the nav or footer. **Title case, no period.** Full-page buttons (hero + Discovery): `padding: '11px 22px', fontSize: '14px'`. Modal buttons: `padding: '10px 20px', fontSize: '13px'`, deliberately the smallest; **one exception:** "Buy the Guide · $37" is `12px 26px` at `15px` (David, 2026-10-04: too small for the pop-up's only action). **Link:** `https://cal.com/david-peterson-40s7lw/free-discovery-call`, new tab (`target="_blank" rel="noopener noreferrer"`).
+
+`EmailOption`, **on the Discovery CTA card only** (the middle rung of the readiness ladder): "Not ready to schedule?" then **"Email"** on its own line (via `<br />`), a mailto to **`david@franklinaisolutions.com`**. **No period.** Inter 15px, #8892a4, link #60a5fa at 600, marginTop 18px.
+
+- **Description** (Inter 16px, #8892a4, `marginTop: '0'`, `marginBottom: '18px'`, `lineHeight: '1.7'`): **"A monthly newsletter for physical therapy practices that takes a look at what's going on in your practice and what to do about it."** (David, 2026-10-04). **It appears twice, word for word (card and `NewsletterModal`); they move together.** "about" and "it." are joined by `&nbsp;` so "it." never sits alone on iPhone portrait. `grep -c "A monthly newsletter for physical therapy practices"` → **2**.
+
+**`NewsletterModal`** (the fourth modal): title **"The Operator"**, subline **"Free to subscribe."** (Inter 14px/600/#8899b0), the same description, then a `borderTop` divider wrapping a **`<form>`**: an email input (cream #f0e6d3 on rgba(255,255,255,0.04), 1px border rgba(96,165,250,0.3), 8px radius, **16px font to prevent iOS zoom**, `WebkitAppearance: 'none'`, flex `1 1 220px`, maxWidth 280px, 44px tall, **`name="email_address"`, `required`**) and the ghost Subscribe button (**`type="submit"`**). Under it, **"Then check your email to confirm."** (Inter 14px, #8892a4, marginTop 12px, centered), **hidden once the success line shows**; then the shared bottom Close. **The 44px alignment fix:** `height`/`minHeight: '44px'`, `boxSizing: 'border-box'`, `display: 'inline-flex'`, centering, and **`marginTop: '0'`** (cancels `.btn`'s `margin-top: 8px`); keep all of them.
+
+| Success | Row replaced by **"Almost there. Check your email to confirm."** (`role="status"`; Inter 15px, #f0e6d3, lineHeight 1.5, min-height 44px so the modal does not jump); the modal **closes itself after 2.5 seconds** (a three-line success state that stayed open was rejected as too wordy, 2026-09-27). |
+
+| Kit rejects the address | Stays open: **"That email address doesn't look right. Check it and try again."** (`role="alert"`; Inter 14px, #8899b0, lineHeight 1.5, centered) |
+
+| Hero trust subline | Inter | 400 | 15px, #8892a4; **"Built to Handle HIPAA"**, title case, **no period**; marginTop 0, marginBottom clamp(4px, 1vw, 8px), no link |
+
+| Card body text (all seven cards) | Inter | 400 | **16px, #8892a4, line-height 1.7 on every card** (David, 2026-12-02: three sizes read as different fonts). Four cards get it from `.card-text`; How It Works and Pricing from an inline `fontSize: '16px', lineHeight: '1.7'` on each `step-item__text`; the Newsletter description inline. ⚠️ **The 1.7 line spacing is NOT approved: see Open Items.** |
+
+| Ghost buttons | Inter (btn--ghost) | 600–700 | 15px, **title case, no period** |
+
+| Modal sublines | Inter | 600 | 14px, #8899b0, marginBottom 16px |
+
+| Modal feature rows (GlowPT and case study, one shared `ModalFeatureList`) | Inter | 400 / 700 check | 15px, #f0e6d3 text, #60a5fa check, single column |
+
+**Nav, footer, newsletter and email-option type is specified in those sections.** Google Fonts import (locked, in `index.html`): `Playfair+Display:ital,wght@0,700;0,800;1,800&family=Inter:wght@400;500;600;700;800`. Nothing on the page is italic, so the `1,800` italic face is unused, left in. **The Instagram posts set "The Operator" in Inter; the site's subhead stays Playfair. Do not "reconcile" them.** ⚠️ **If a rule does not state `fontStyle`, it is one inherited value away from a face you did not choose** (glowpt.app's hero rendered italic in Safari until pinned with `fontStyle: 'normal'`).
+
+All four (`EbookModal`, `GlowPTModal`, `CaseStudyModal`, `NewsletterModal`) lock page scroll via a `useEffect` setting `document.body.style.overflow = 'hidden'` on mount, restoring on unmount; each closes on the X, a backdrop click, **or the bottom Close**. **`NewsletterModal` also closes itself 2.5s after a successful signup** (a second `useEffect` clears its timer on unmount). **The bottom Close** (David, 2026-09-27: close from top or bottom, consistently) is one shared **`ModalCloseButton`**, last in every modal, 24px below the content: "Close", Inter 13px/600, #8892a4, transparent, **1px frame rgba(136, 146, 164, 0.35)**, radius 12px, padding `10px 20px`. **Grey, not a blue ghost, on purpose:** in `GlowPTModal` it sits under the filled discovery-call button and must not take the bottom, strongest position. Not a divider.
+
+- **GlowPT:** title "GlowPT"; teaser (`card-text`, `:last-of-type`, no inline overrides) **"The GlowPT app helps physical therapy patients stay engaged between visits and finish their plans of care."** (identical to the modal description **and to glowpt.app's landing header and More Info modal**); "More Info" (btn--ghost) → `GlowPTModal`. **All GlowPT buttons stay inside the modal**: a visitor reaches the price and features before a signup link.
+
+**Paragraphs 1 and 2 are the book's final chapter 1, word for word** (`f841663`, David, 2026-10-16), **and the book wins**; **never reintroduce the two retired framings** (the accident framing and the departmental split). **Footer** (borderTop hairline, paddingTop 24px, centered): one **ghost** button **"Buy the Guide · $37"** (`padding: '12px 26px', fontSize: '15px', marginTop: '0'`; the price lives in the label, joined by a middot; **no standalone price line**) linking to `https://franklinai.kit.com/products/what-your-practice-actually-sells` (`target="_blank" rel="noopener noreferrer"`), then **"A downloadable PDF."** (Inter 14px, #8892a4, lineHeight 1.5, marginTop 12px), then the shared Close.
+
+Both buttons `padding: '10px 20px', fontSize: '13px'`, `target="_blank" rel="noopener noreferrer"`. The **second** sits in a `<div style={{ marginTop: '12px' }}>` with its own `marginTop: '0'`; the first keeps `.btn`'s inherited 8px (**if the order changes, the wrapper moves to whichever is second**). ⚠️ **The ghost's label and destination match glowpt.app's own primary button** (`<Link to="/onboard">`); **if that label changes, this one changes with it.** **Settled; do not silently redo:** (1) **self-serve first, call second** (David's call, after being told the bottom is the stronger position); (2) **styles NOT flipped**; (3) **the discovery call stays in this modal** (a $275/month product keeps the option to talk first).
+
+- **Pricing** (heading "Pricing"): three tiers, step-stack `marginTop: '0'`: **Websites** (`pricePrefix: 'From'`, `$3,500`; text "A website or tool for your practice. One flat fee, set up front."), **Custom Apps** (`pricePrefix: 'From'`, `$10,000`; text "A full custom app, built around how your practice runs. User logins, admin tools, messaging, alerts, whatever the job needs. One flat fee, set up front."; the middle sentence came from the Build step, David, 2026-12-01; no subtext, and the `subtext` field is gone) and **Monthly Care** (a `prices` array of two lines; text "Optional. Covers hosting, maintenance, security, and updates."). **Both rungs close on the identical sentence** (`grep -c "One flat fee, set up front."` → **2**); **do not join "up" and "front."** (David, 2026-12-01: "up" belongs with "set"). "your practice" here names no niche. Single price line: Playfair 700, 27.7px, blue, marginTop 4px, wrapper marginBottom 6px. **Monthly Care's two price lines:** each a label ("Websites", "Custom Apps", title case at David's word; Inter 15px, #8892a4, lineHeight 1.4, marginTop 12px, marginBottom 0) with its price line directly under it (margin 0, suffix span 20px); wrapper marginBottom 10px before the text. ⚠️ **Monthly Care's `$350` is not GlowPT's price** (GlowPT is `$275`).
+
+- **Discovery CTA:** heading **"Let's Build"**; copy "Every project starts with a conversation. Tell us what you need or what's not working, and we'll figure out what to build."; CTA "Book a Free Discovery Call" (`marginTop: 'clamp(4px, 1vw, 8px)', padding: '11px 22px', fontSize: '14px'`); `<EmailOption />` beneath, the **only** place it appears. Section `id="discovery"`.
+
+**The `/confirmed` page** (where Kit sends a reader after confirming): **no nav** (David, 2026-10-16); the card leads, with `paddingTop: clamp(56px, 16vh, 160px)` above it, then the footer. The card copies the newsletter masthead (**Newsletter** / **The Operator**), then *"Thanks for confirming. You're on the list for The Operator. The next issue will come straight to your inbox."* (the welcome email's own sentences), then two ghost buttons: **Visit FranklinAI** (to `/`) and, second in a 12px wrapper, **Read the Latest Issue**, opening `LATEST_ISSUE_URL` (the newsletter-site post of the latest issue) in a new tab. **⛔ Update `LATEST_ISSUE_URL` each time an issue is sent** (Kit's "Congrats" screen after sending shows the post's link). `App()` chooses the page by path; **`npm run build` copies `dist/index.html` to `dist/confirmed/index.html`** so Amplify serves it with a 200 (its fallback served a 404 status). **Keep both.**
+
+- **Duplicated on purpose, edited together:** the newsletter description (card + modal; `grep -c "A monthly newsletter for physical therapy practices"` → **2**); **across repos**, the GlowPT pitch sentence and the eight bullets (`grep -c "stay engaged between visits"` → **2** here, and **1** each in `glowpt/src/lib/marketing.js` and `glowpt/src/screens/Landing.jsx`; the modal's copy is broken over two source lines after "visits", on purpose, so the line numbers below it hold; glowpt's landing header ends `plans&nbsp;of&nbsp;care.` so "care." never sits alone on a phone).
+
+> **Four things are deliberate:** **no job title and no employer** (do not write a role, employer, or clinic back in); **no niche** (the bio is the umbrella's proof; **do not "reconcile" it to the niche-forward headline**, proposed and rejected); **"Healthcare, research, and education" and "nonprofit and for-profit" are two different axes and stay in separate clauses** (sector vs tax structure); **"That experience" in paragraph 2 depends on paragraph 1**, so a rewrite of paragraph 1 must leave it something to point at.
+
+| **Card body line spacing — NEXT SESSION** | `7dff4c1` put all seven cards' body text on 16px / line-height 1.7 (27.2px). **David, same evening: the looser lines "look awful".** Before it, Newsletter was 15px / 1.5 and How It Works and Pricing 15px / 1.65; Available, Custom Work, About and Let's Build were already 16px / 1.7 and he read those as fine, so ask which cards he means before changing anything. Whatever is chosen, **all seven keep one size and one line spacing**; the four `.card-text` cards would need an inline `lineHeight` (no `global.css` edits). Separate, untouched: the 300px desktop column on How It Works and Pricing; the `/confirmed` sentence, still 15px. |
+
+- **V102** (2026-12-01) — The pricing card's heading is "Pricing"; the care label is "Custom Apps"; "needs." and "terms." can no longer strand in How It Works (`f6a7e88`, `2f6049e`; all three confirmed by David on his phone).
 
 # 0ww. LINES REPLACED IN V106 (2026-12-02): card body text set to 16px / 1.7 on all seven cards; the V101 Change History line retired from the last five
 
