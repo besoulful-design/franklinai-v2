@@ -15,6 +15,7 @@ section of CLAUDE.md, copied from the GlowPT repo's 2026-09-12 trim.
 **Sections, newest bank first.** When a later trim banks more, add a new numbered
 section ABOVE section 1 and say what it holds.
 
+0zz. Lines replaced in V109 (Savu replaces Dolly as the test reader; the buyer follow-up's test-buyer note), plus the V104 Change History line.
 0yy. Lines replaced in V108 (card text 18px; Pricing figures tightened under their subheads), plus the V103 Change History line.
 0xx. Lines replaced in V107 (Source Sans 3; card text 17px / 1.5; buttons and pop-ups one size up), plus the closed card line-spacing Open Item and the V102 Change History line.
 0ww. Lines replaced in V106 (card body text 16px on all seven cards), plus the V101 Change History line.
@@ -63,6 +64,18 @@ section ABOVE section 1 and say what it holds.
 3. `CLAUDE-MD-TRIM-HANDOFF.md`, the note that started the V58 trim.
 
 ---
+
+# 0zz. LINES REPLACED IN V109 (2026-12-06): Savu replaces Dolly as the test reader; the buyer follow-up row gains the test-buyer note; the V104 Change History line retired from the last five
+
+# FranklinAI — Project Instructions (Version 108, Current)
+
+# FranklinAI — Project Instructions (Version 108, Current)
+
+| **Subscribers** | **Three as of 2026-10-20:** **Felix** (`felixzheng0813@…`, David's husband), **Kevin** (`kevin.e.gard@…`, a PT reader), **Dolly** (`besoulful+dolly@…`, the test reader kept so David sees each issue arrive). **Every other test address is unsubscribed; unsubscribe any new one before an issue goes out** (a buyer's purchase and download are unaffected). Lists lag a minute after an unsubscribe. |
+
+| **Automated emails** | All from **FranklinAI** on the **"Text only"** template (Classic, the default), **its "Built with Kit" badge off** (Broadcasts → Email templates → Text only → Additional; one switch for every email). **Welcome:** sequence *The Operator: welcome* (`2931894`), one email, right away, via **two Rules** (subscribes to form *The Operator site signup*, or to form *Newsletter site*). **Buyer follow-up:** sequence *Guide buyers: follow-up* (`2931893`, email `10441959`), one email with **Operator line A** (buyers join the list directly), **delay 2 days** (sends at 11 AM Eastern), via the **Visual automation "Guide buyers"** (Product purchased; Rules has no purchase trigger). No kite-and-wordmark email footer unless David asks (images get blocked; it reads as marketing). |
+
+- **V104** (2026-12-02) — Every card heading has a flat 12px beneath it, as Available had; the About photo sits 18px below its heading (`759cfd8`; confirmed by David on his phone).
 
 # 0yy. LINES REPLACED IN V108 (2026-12-03): card text, the hero subline and the /confirmed sentence go to 18px; each Pricing figure tightened to about 11px under its subhead; the V103 Change History line retired from the last five
 
