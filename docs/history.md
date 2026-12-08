@@ -15,6 +15,7 @@ section of CLAUDE.md, copied from the GlowPT repo's 2026-09-12 trim.
 **Sections, newest bank first.** When a later trim banks more, add a new numbered
 section ABOVE section 1 and say what it holds.
 
+0aaa. Lines replaced in V110 (Issue 2 sent; the one-ask rule rotates across the shelf; the newsletter-site setting before the send; the Calendar's companion file), plus the V105 Change History line.
 0zz. Lines replaced in V109 (Savu replaces Dolly as the test reader; the buyer follow-up's test-buyer note), plus the V104 Change History line.
 0yy. Lines replaced in V108 (card text 18px; Pricing figures tightened under their subheads), plus the V103 Change History line.
 0xx. Lines replaced in V107 (Source Sans 3; card text 17px / 1.5; buttons and pop-ups one size up), plus the closed card line-spacing Open Item and the V102 Change History line.
@@ -64,6 +65,22 @@ section ABOVE section 1 and say what it holds.
 3. `CLAUDE-MD-TRIM-HANDOFF.md`, the note that started the V58 trim.
 
 ---
+
+# 0aaa. LINES REPLACED IN V110 (2026-12-08): Issue 2 sent and closing on GlowPT; the one-ask rule rotates across the shelf ("GlowPT is never pitched inside an issue" retired); "Add to your Newsletter site" goes on before the send; the Calendar's companion file named; the V105 Change History line retired from the last five
+
+# FranklinAI — Project Instructions (Version 109, Current)
+
+# FranklinAI — Project Instructions (Version 109, Current)
+
+- **Next (David, 2026-10-27):** **Issue 2, 2026-11-17** (dates live in the Calendar; Issues 3 and 4 slid with it). **Send-day routine, every issue:** Kit broadcast → publish to the newsletter site → **Code updates `LATEST_ISSUE_URL` in `App.jsx`** → David posts the Reel from @franklinaisolutions (confirm Instagram's AI label). Between issues: one Instagram post a week, a carousel and a static alternating, built in the Reel kit, never a site matter. **Every email comes from "FranklinAI"** and signs off "David Peterson" over the company name.
+
+**The Content Calendar** (a claude.ai document) is the source of truth for all content and marketing; this file holds none beyond what the site displays. It is **newsletter-led**: *The Operator*, **monthly** (a Tuesday, on dates set in the Calendar; public copy says only "monthly"), 400–600 words, free, written Sunday on a phone. **Instagram is the only discovery surface.** **The discovery call is the only door** for the custom build (GlowPT has a second); **each issue makes one ask, matched to the issue** (see Offer Ladder). The addressee is the **owner**; the office manager is the multiplier. The spearhead is **model confusion** ("You're running an insurance practice with cash-model marketing"), across **six spines**: (A) model confusion, (B) plan-of-care completion, (C) team, hiring, retention, and modeling, (D) your numbers, (E) AI in your practice, (F) systems and delegation. **The guides are a five-book series in the order A, B, C, F, E; the order and each book's shape live in the Calendar.** The four-video YouTube arc is **parked whole**.
+
+**One ask per issue, matched to the issue** (David, 2026-10-16; **reverses** the August 30 rule that every issue closes on the call). Issues the guide answers (the model-confusion issues: 1, 2, 4) **close on the guide**; others (AI, systems and similar) **close on the discovery call**. **Never both. GlowPT is never pitched inside an issue.** The call stays on the site and in the guide's P.S.: newsletter, guide, call.
+
+| **Kit MCP** | A claude.ai connector since 2026-10-04; **needs the Creator plan.** **It can write: read freely, but show David the exact change and get his yes before any write.** Avoid `list_forms` (Kit warns it can publish unsaved form edits). **It cannot** upload a file, edit a product page, forms, the confirmation email or email templates, create Rules or Visual automations, or send a test or schedule a broadcast: David's clicks. **A test send:** the **eye icon** (Preview) at the right end of the broadcast editor's toolbar; links in a test email open Kit's "Link preview" page, which is normal. **`update_broadcast` with `public: true`** = the Publish page's **"Add to your Newsletter site"**. |
+
+- **V105** (2026-12-02) — How It Works reworded so every step fits a website as well as an app; Grow ends "as your needs change"; the card stays (`02bff87`; confirmed by David on his phone).
 
 # 0zz. LINES REPLACED IN V109 (2026-12-06): Savu replaces Dolly as the test reader; the buyer follow-up row gains the test-buyer note; the V104 Change History line retired from the last five
 
