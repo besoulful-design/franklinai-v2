@@ -262,7 +262,7 @@ const KIT_FORM_URL = 'https://app.kit.com/forms/9962049/subscriptions';
 // /confirmed page so a new subscriber can read it right away instead of
 // waiting up to a month. UPDATE THIS WHEN EACH NEW ISSUE IS SENT (Kit shows
 // the post's link on the "Congrats" screen after sending).
-const LATEST_ISSUE_URL = 'https://franklinai.kit.com/posts/you-re-running-an-insurance-practice-with-cash-model-marketing';
+const LATEST_ISSUE_URL = 'https://franklinai.kit.com/posts/your-schedule-is-full-your-plans-of-care-aren-t';
 
 function NewsletterModal({ onClose }) {
   const [email, setEmail] = useState('');
